@@ -17,6 +17,7 @@
 #       GOST2.304-81TypeA.sfd GOST2.304-81TypeB.sfd GOST2.304-81TypeA.fea GOST2.304-81TypeB.fea
 
 import fontforge
+import math
 import os
 import re
 import sys
@@ -78,9 +79,11 @@ LOWER_DEFAULT = 5
 # Type B digits are rectilinear: straight sides, small radii from the round
 # stroke joins.  They are defined directly in Type B units (d = 140, cap 1400).
 
+DIGIT_RADIUS = 120.0
+
 DIGIT_PATHS = {
 	'zero': [ ( [ (210, 70), (770, 70), (770, 1330), (210, 1330) ], True ) ],
-	'one': [ ( [ (210, 1120), (350, 1330), (350, 70) ], False ) ],
+	'one': [ ( [ (210, 1120), (490, 1330), (490, 70) ], False ) ],
 	'two': [ ( [ (210, 1330), (770, 1330), (770, 780), (210, 70), (770, 70) ], False ) ],
 	'three': [ ( [ (210, 1330), (770, 1330), (770, 70), (210, 70) ], False ),
 		( [ (420, 700), (770, 700) ], False ) ],
@@ -88,13 +91,78 @@ DIGIT_PATHS = {
 		( [ (210, 700), (770, 700) ], False ),
 		( [ (210, 700), (520, 1330) ], False ) ],
 	'five': [ ( [ (770, 1330), (210, 1330), (210, 700), (770, 700), (770, 70), (210, 70) ], False ) ],
-	'six': [ ( [ (490, 1330), (210, 1330), (210, 70), (770, 70), (770, 700), (210, 700) ], False ) ],
+	'six': [ ( [ (770, 1330), (210, 700), (210, 70), (770, 70), (770, 700) ], False ),
+		( [ (210, 700), (770, 700) ], False ) ],
 	'seven': [ ( [ (210, 1330), (770, 1330), (350, 70) ], False ) ],
 	'eight': [ ( [ (210, 70), (770, 70), (770, 1330), (210, 1330) ], True ),
 		( [ (210, 700), (770, 700) ], False ) ],
-	'nine': [ ( [ (210, 700), (210, 1330), (770, 1330), (770, 70), (490, 70) ], False ),
+	'nine': [ ( [ (210, 70), (770, 700), (770, 1330), (210, 1330), (210, 700) ], False ),
 		( [ (210, 700), (770, 700) ], False ) ],
 }
+
+
+def digitFillet ( previous, vertex, following, radius ) :
+	ux = previous[ 0 ] - vertex[ 0 ]
+	uy = previous[ 1 ] - vertex[ 1 ]
+	vx = following[ 0 ] - vertex[ 0 ]
+	vy = following[ 1 ] - vertex[ 1 ]
+	lu = math.hypot( ux, uy )
+	lv = math.hypot( vx, vy )
+	if lu < 1.0 or lv < 1.0 :
+		return None
+	ux /= lu ; uy /= lu
+	vx /= lv ; vy /= lv
+	angle = math.acos( max( -1.0, min( 1.0, ux * vx + uy * vy ) ) )
+	# Keep diagonal junctions sharp, round square-ish corners and shallow bends.
+	if angle < math.radians( 75.0 ) or angle > math.radians( 105.0 ) :
+		return None
+	t = radius / math.tan( angle / 2.0 )
+	t = min( t, 0.45 * lu, 0.45 * lv )
+	if t < 1.0 :
+		return None
+	ax = vertex[ 0 ] + ux * t
+	ay = vertex[ 1 ] + uy * t
+	bx = vertex[ 0 ] + vx * t
+	by = vertex[ 1 ] + vy * t
+	k = 0.5523
+	c1 = ( ax + ( vertex[ 0 ] - ax ) * k, ay + ( vertex[ 1 ] - ay ) * k )
+	c2 = ( bx + ( vertex[ 0 ] - bx ) * k, by + ( vertex[ 1 ] - by ) * k )
+	return ( ax, ay ), c1, c2, ( bx, by )
+
+
+def roundedCommands ( points, radius, closed ) :
+	count = len( points )
+	fillets = [ None ] * count
+	indexes = range( count ) if closed else range( 1, count - 1 )
+	for i in indexes :
+		fillets[ i ] = digitFillet( points[ ( i - 1 ) % count ], points[ i ],
+			points[ ( i + 1 ) % count ], radius )
+	commands = []
+	if closed :
+		start = fillets[ 0 ][ 0 ] if fillets[ 0 ] else points[ 0 ]
+		commands.append( ( 'm', start ) )
+		for i in range( count ) :
+			f = fillets[ i ]
+			if f :
+				a, c1, c2, b = f
+				if i > 0 :
+					commands.append( ( 'l', a ) )
+				commands.append( ( 'c', ( c1, c2, b ) ) )
+			elif i > 0 :
+				commands.append( ( 'l', points[ i ] ) )
+		commands.append( ( 'l', start ) )
+	else :
+		commands.append( ( 'm', points[ 0 ] ) )
+		for i in range( 1, count - 1 ) :
+			f = fillets[ i ]
+			if f :
+				a, c1, c2, b = f
+				commands.append( ( 'l', a ) )
+				commands.append( ( 'c', ( c1, c2, b ) ) )
+			else :
+				commands.append( ( 'l', points[ i ] ) )
+		commands.append( ( 'l', points[ -1 ] ) )
+	return commands, closed
 
 
 def buildDigits ( font ) :
@@ -102,15 +170,21 @@ def buildDigits ( font ) :
 		glyph = font[ name ]
 		pen = glyph.glyphPen( replace = True )
 		for points, closed in paths :
-			pen.moveTo( points[ 0 ] )
-			for point in points[ 1: ] :
-				pen.lineTo( point )
+			commands, closed = roundedCommands( points, DIGIT_RADIUS, closed )
+			for command, value in commands :
+				if command == 'm' :
+					pen.moveTo( value )
+				elif command == 'l' :
+					pen.lineTo( value )
+				elif command == 'c' :
+					pen.curveTo( *value )
 			if closed :
 				pen.closePath()
 			else :
 				pen.endPath()
 		pen = None
-		glyph.width = 560 if name == 'one' else 980
+		glyph.width = 700 if name == 'one' else 980
+
 
 
 def is_cyrillic_upper ( ch ) :
