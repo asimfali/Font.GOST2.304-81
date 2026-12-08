@@ -23,7 +23,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 0
 CreationTime: 1422632559
-ModificationTime: 1796714699
+ModificationTime: 1796718095
 PfmFamily: 33
 TTFWeight: 400
 TTFWidth: 5
@@ -60,7 +60,7 @@ OS2Vendor: 'NCSM'
 MarkAttachClasses: 1
 DEI: 91125
 LangName: 1033 "" "" "Regular" "" "" "01.00.0000" "" "" "" "Sergei S. Betke" "" "" "" "Copyright (c) 2015, Sergey S. Betke sergey.s.betke@yandex.ru,+AAoA-with no Reserved Font Name GOST 2.304-81.+AAoACgAA-This Font Software is licensed under the SIL Open Font License, Version 1.1.+AAoA-This license is copied below, and is also available with a FAQ at:+AAoA-http://scripts.sil.org/OFL+AAoACgAK------------------------------------------------------------+AAoA-SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007+AAoA------------------------------------------------------------+AAoACgAA-PREAMBLE+AAoA-The goals of the Open Font License (OFL) are to stimulate worldwide+AAoA-development of collaborative font projects, to support the font creation+AAoA-efforts of academic and linguistic communities, and to provide a free and+AAoA-open framework in which fonts may be shared and improved in partnership+AAoA-with others.+AAoACgAA-The OFL allows the licensed fonts to be used, studied, modified and+AAoA-redistributed freely as long as they are not sold by themselves. The+AAoA-fonts, including any derivative works, can be bundled, embedded, +AAoA-redistributed and/or sold with any software provided that any reserved+AAoA-names are not used by derivative works. The fonts and derivatives,+AAoA-however, cannot be released under any other type of license. The+AAoA-requirement for fonts to remain under this license does not apply+AAoA-to any document created using the fonts or their derivatives.+AAoACgAA-DEFINITIONS+AAoAIgAA-Font Software+ACIA refers to the set of files released by the Copyright+AAoA-Holder(s) under this license and clearly marked as such. This may+AAoA-include source files, build scripts and documentation.+AAoACgAi-Reserved Font Name+ACIA refers to any names specified as such after the+AAoA-copyright statement(s).+AAoACgAi-Original Version+ACIA refers to the collection of Font Software components as+AAoA-distributed by the Copyright Holder(s).+AAoACgAi-Modified Version+ACIA refers to any derivative made by adding to, deleting,+AAoA-or substituting -- in part or in whole -- any of the components of the+AAoA-Original Version, by changing formats or by porting the Font Software to a+AAoA-new environment.+AAoACgAi-Author+ACIA refers to any designer, engineer, programmer, technical+AAoA-writer or other person who contributed to the Font Software.+AAoACgAA-PERMISSION & CONDITIONS+AAoA-Permission is hereby granted, free of charge, to any person obtaining+AAoA-a copy of the Font Software, to use, study, copy, merge, embed, modify,+AAoA-redistribute, and sell modified and unmodified copies of the Font+AAoA-Software, subject to the following conditions:+AAoACgAA-1) Neither the Font Software nor any of its individual components,+AAoA-in Original or Modified Versions, may be sold by itself.+AAoACgAA-2) Original or Modified Versions of the Font Software may be bundled,+AAoA-redistributed and/or sold with any software, provided that each copy+AAoA-contains the above copyright notice and this license. These can be+AAoA-included either as stand-alone text files, human-readable headers or+AAoA-in the appropriate machine-readable metadata fields within text or+AAoA-binary files as long as those fields can be easily viewed by the user.+AAoACgAA-3) No Modified Version of the Font Software may use the Reserved Font+AAoA-Name(s) unless explicit written permission is granted by the corresponding+AAoA-Copyright Holder. This restriction only applies to the primary font name as+AAoA-presented to the users.+AAoACgAA-4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font+AAoA-Software shall not be used to promote, endorse or advertise any+AAoA-Modified Version, except to acknowledge the contribution(s) of the+AAoA-Copyright Holder(s) and the Author(s) or with their explicit written+AAoA-permission.+AAoACgAA-5) The Font Software, modified or unmodified, in part or in whole,+AAoA-must be distributed entirely under this license, and must not be+AAoA-distributed under any other license. The requirement for fonts to+AAoA-remain under this license does not apply to any document created+AAoA-using the Font Software.+AAoACgAA-TERMINATION+AAoA-This license becomes null and void if any of the above conditions are+AAoA-not met.+AAoACgAA-DISCLAIMER+AAoA-THE FONT SOFTWARE IS PROVIDED +ACIA-AS IS+ACIA, WITHOUT WARRANTY OF ANY KIND,+AAoA-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF+AAoA-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT+AAoA-OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE+AAoA-COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,+AAoA-INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL+AAoA-DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING+AAoA-FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM+AAoA-OTHER DEALINGS IN THE FONT SOFTWARE." "http://scripts.sil.org/OFL"
-LangName: 1049 "" "+BBMEHgQhBCIA 2.304-81" "+BB4EMQRLBEcEPQRLBDkA" "" "+BBMEHgQhBCIA 2.304-81 +BCIEOAQ/ +BBAA" "" "" "" "" "+BBEENQRCBDoENQAA +BCEENQRABDMENQQ5 +BCEENQRABDMENQQ1BDIEOARH"
+LangName: 1049 "" "+BBMEHgQhBCIA 2.304-81 +BCIEOAQ/ +BBEA" "+BB4EMQRLBEcEPQRLBDkA" "" "+BBMEHgQhBCIA 2.304-81 +BCIEOAQ/ +BBEA" "" "" "" "" "+BBEENQRCBDoENQAA +BCEENQRABDMENQQ5 +BCEENQRABDMENQQ1BDIEOARH"
 GaspTable: 3 8 2 22 13 65535 7 1
 MATH:ScriptPercentScaleDown: 71
 MATH:ScriptScriptPercentScaleDown: 51
@@ -586,13 +586,11 @@ Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-490 70 m 0
- 643.066666667 70 770 201.815384615 770 360.769230769 c 2
- 770 1039.23076923 l 2
- 770 1198.18461538 643.066666667 1330 490 1330 c 0
- 336.933333333 1330 210 1198.18461538 210 1039.23076923 c 2
- 210 360.769230769 l 2
- 210 201.815384615 336.933333333 70 490 70 c 0
+210 70 m 0
+ 770 70 l 0
+ 770 1330 l 0
+ 210 1330 l 0
+ 210 70 l 0
 EndSplineSet
 EndChar
 
@@ -603,11 +601,9 @@ Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-210 1039.23076923 m 1
- 349.533333333 1330 l 1
- 350 1330 l 1
- 350 70 l 1
- 349.533333333 70 l 1029
+210 1120 m 0
+ 350 1330 l 0
+ 350 70 l 1024
 EndSplineSet
 EndChar
 
@@ -618,13 +614,11 @@ Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-210 70 m 1
- 770 70 l 1025
-224.933333333 1136.15384615 m 0
- 260.4 1241.8 367.733333333 1330 490 1330 c 0
- 643.066666667 1330 770 1198.18461538 770 1039.23076923 c 0
- 770 985.923076923 759.733333333 936.492307692 732.666666667 893.846153846 c 2
- 210 70.9692307692 l 1025
+210 1330 m 0
+ 770 1330 l 0
+ 770 780 l 0
+ 210 70 l 0
+ 770 70 l 1024
 EndSplineSet
 EndChar
 
@@ -635,14 +629,12 @@ Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-210 1330 m 1
- 378 1330 l 2
- 561.68 1330 714 1198.18461538 714 1039.23076923 c 0
- 714 880.276923077 621.04 749.430769231 434 749.430769231 c 1024
-434 747.492307692 m 0
- 630.649794878 747.492307692 770 565.252265105 770 409.230769231 c 4
- 770 217.323076923 595.28 70 378 70 c 2
- 210 70 l 1025
+420 700 m 0
+ 770 700 l 1024
+210 1330 m 0
+ 770 1330 l 0
+ 770 70 l 0
+ 210 70 l 1024
 EndSplineSet
 EndChar
 
@@ -653,13 +645,12 @@ Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-583.333333333 651.538461538 m 1
- 583.333333333 70 l 1
- 582.4 70 l 1029
-770 360.769230769 m 1
- 210 360.769230769 l 1
- 443.333333333 1330 l 1
- 444.266666667 1330 l 1025
+210 700 m 0
+ 520 1330 l 1024
+210 700 m 0
+ 770 700 l 1024
+770 70 m 0
+ 770 1330 l 1024
 EndSplineSet
 EndChar
 
@@ -670,14 +661,12 @@ Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-434 748.461538462 m 0
- 630 748.461538462 770 584.661538462 770 409.230769231 c 0
- 770 213.446153846 624.4 70 391.44 70 c 2
- 210 70 l 1025
-770 1330 m 1
- 210 1330 l 1
- 210 748.461538462 l 1
- 434 748.461538462 l 1025
+770 1330 m 0
+ 210 1330 l 0
+ 210 700 l 0
+ 770 700 l 0
+ 770 70 l 0
+ 210 70 l 1024
 EndSplineSet
 EndChar
 
@@ -688,14 +677,12 @@ Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-210 748.461538462 m 1
- 490 748.461538462 l 2
- 652.4 748.461538462 770 583.692307692 770 409.230769231 c 0
- 770 236.707692308 653.333333333 70 490 70 c 0
- 327.6 70 210 235.738461538 210 409.230769231 c 2
- 210 796.923076923 l 2
- 210 840.538461538 235.2 910.323076923 286.533333333 1007.24615385 c 0
- 349.066666667 1125.49230769 469.466666667 1265.06153846 583.333333333 1330 c 1024
+490 1330 m 0
+ 210 1330 l 0
+ 210 70 l 0
+ 770 70 l 0
+ 770 700 l 0
+ 210 700 l 1024
 EndSplineSet
 EndChar
 
@@ -706,10 +693,9 @@ Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-210 1184.61538462 m 1
- 210 1330 l 1
- 770 1330 l 1
- 490 70 l 1025
+210 1330 m 0
+ 770 1330 l 0
+ 350 70 l 1024
 EndSplineSet
 EndChar
 
@@ -720,16 +706,13 @@ Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-490 70 m 0
- 331.6 70 210 217.323076923 210 409.230769231 c 0
- 210 603.076923077 330.8 748.461538462 490 748.461538462 c 4
- 650.8 748.461538462 770 601.138461538 770 409.230769231 c 0
- 770 216.353846154 647.6 70 490 70 c 0
-490 748.461538462 m 0
- 358.8 748.461538462 250 880.276923077 250 1039.23076923 c 0
- 250 1198.18461538 358.8 1330 490 1330 c 0
- 621.2 1330 730 1198.18461538 730 1039.23076923 c 0
- 730 880.276923077 621.2 748.461538462 490 748.461538462 c 0
+210 700 m 0
+ 770 700 l 1024
+210 70 m 0
+ 770 70 l 0
+ 770 1330 l 0
+ 210 1330 l 0
+ 210 70 l 0
 EndSplineSet
 EndChar
 
@@ -740,14 +723,13 @@ Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-770 651.538461538 m 1
- 490 651.538461538 l 2
- 327.6 651.538461538 210 816.307692308 210 990.769230769 c 0
- 210 1163.29230769 326.666666667 1330 490 1330 c 0
- 652.4 1330 770 1164.26153846 770 990.769230769 c 2
- 770 603.076923077 l 2
- 770 559.461538462 744.8 489.676923077 693.466666667 392.753846154 c 0
- 630.933333333 274.507692308 510.533333333 134.938461538 396.666666667 70 c 1024
+210 700 m 0
+ 770 700 l 1024
+210 700 m 0
+ 210 1330 l 0
+ 770 1330 l 0
+ 770 70 l 0
+ 490 70 l 1024
 EndSplineSet
 EndChar
 

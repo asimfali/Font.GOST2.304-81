@@ -38,3 +38,26 @@ def resetGlyphNames ( font, names = 'AGL For New Fonts' ) :
 	for glyph in font :
 		if font[ glyph ].unicode != -1 :
 			font[ glyph ].glyphname = fontforge.nameFromUnicode( font[ glyph ].unicode, names )
+
+def setRussianNames ( font ) :
+	"""Keep the Russian localized names in sync with the English ones.
+
+	Windows shows the Russian family name first, so an inherited name makes
+	Type A and Type B look like the same font (and Type B opens as Type A).
+	"""
+	english = {}
+	for lang, name, value in font.sfnt_names :
+		if lang == 'English (US)' :
+			english[ name ] = value
+	family = english.get( 'Family', font.familyname )
+	fullname = english.get( 'Fullname', font.fullname )
+	subfamily = english.get( 'SubFamily', font.weight )
+
+	def ru ( value ) :
+		return ( value.replace( 'GOST', 'ГОСТ' )
+			.replace( 'Type A', 'Тип А' ).replace( 'Type B', 'Тип Б' )
+			.replace( 'Regular', 'Обычный' ).replace( 'Italic', 'Наклонный' ) )
+
+	font.appendSFNTName( 'Russian', 'Family', ru( family ) )
+	font.appendSFNTName( 'Russian', 'SubFamily', ru( subfamily ) )
+	font.appendSFNTName( 'Russian', 'Fullname', ru( fullname ) )

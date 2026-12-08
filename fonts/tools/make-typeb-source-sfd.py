@@ -21,6 +21,8 @@ import os
 import re
 import sys
 
+import itgFontLib
+
 D = 140.0          # Type B stroke / grid step
 D_A = 100.0        # Type A stroke / grid step
 CAP = 1400.0       # cap height in font units (same for both types)
@@ -71,6 +73,44 @@ GRK_LOWER = {
 
 UPPER_DEFAULT = 6
 LOWER_DEFAULT = 5
+
+# --------------------------------------------------------------------------
+# Type B digits are rectilinear: straight sides, small radii from the round
+# stroke joins.  They are defined directly in Type B units (d = 140, cap 1400).
+
+DIGIT_PATHS = {
+	'zero': [ ( [ (210, 70), (770, 70), (770, 1330), (210, 1330) ], True ) ],
+	'one': [ ( [ (210, 1120), (350, 1330), (350, 70) ], False ) ],
+	'two': [ ( [ (210, 1330), (770, 1330), (770, 780), (210, 70), (770, 70) ], False ) ],
+	'three': [ ( [ (210, 1330), (770, 1330), (770, 70), (210, 70) ], False ),
+		( [ (420, 700), (770, 700) ], False ) ],
+	'four': [ ( [ (770, 70), (770, 1330) ], False ),
+		( [ (210, 700), (770, 700) ], False ),
+		( [ (210, 700), (520, 1330) ], False ) ],
+	'five': [ ( [ (770, 1330), (210, 1330), (210, 700), (770, 700), (770, 70), (210, 70) ], False ) ],
+	'six': [ ( [ (490, 1330), (210, 1330), (210, 70), (770, 70), (770, 700), (210, 700) ], False ) ],
+	'seven': [ ( [ (210, 1330), (770, 1330), (350, 70) ], False ) ],
+	'eight': [ ( [ (210, 70), (770, 70), (770, 1330), (210, 1330) ], True ),
+		( [ (210, 700), (770, 700) ], False ) ],
+	'nine': [ ( [ (210, 700), (210, 1330), (770, 1330), (770, 70), (490, 70) ], False ),
+		( [ (210, 700), (770, 700) ], False ) ],
+}
+
+
+def buildDigits ( font ) :
+	for name, paths in DIGIT_PATHS.items() :
+		glyph = font[ name ]
+		pen = glyph.glyphPen( replace = True )
+		for points, closed in paths :
+			pen.moveTo( points[ 0 ] )
+			for point in points[ 1: ] :
+				pen.lineTo( point )
+			if closed :
+				pen.closePath()
+			else :
+				pen.endPath()
+		pen = None
+		glyph.width = 560 if name == 'one' else 980
 
 
 def is_cyrillic_upper ( ch ) :
@@ -233,6 +273,9 @@ for glyph in font.glyphs() :
 	xmaps[ name ] = ( scale, offset )
 	glyph.width = int( round( inkWidth + 2.0 * D ) )
 
+# Replace the Type A digit skeletons with the rectilinear Type B digits.
+buildDigits( font )
+
 font.strokewidth = D
 font.fontname = 'GOST2.304-81TypeB'
 font.fullname = 'GOST 2.304-81 Type B'
@@ -240,6 +283,9 @@ font.familyname = 'GOST 2.304-81 Type B'
 font.uniqueid = 4500001
 font.os2_xheight = int( XHEIGHT_B )
 font.os2_capheight = int( CAP )
+
+itgFontLib.setRussianNames( font )
+
 font.save( destfile )
 
 # --------------------------------------------------------------------------

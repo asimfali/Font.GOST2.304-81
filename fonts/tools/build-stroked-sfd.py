@@ -165,4 +165,6 @@ for glyphUnicode, glyphname in accentedGlyphs:
 	glyph = font.createChar( glyphUnicode, glyphname )
 	glyph.build()
 
+itgFontLib.setRussianNames( font )
+
 font.save (destfile)

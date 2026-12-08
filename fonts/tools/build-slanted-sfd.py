@@ -49,4 +49,6 @@ font.fontname += "-Italic"
 font.appendSFNTName ('English (US)', 'SubFamily', 'Italic')
 font.appendSFNTName (0x419, 'SubFamily', 'Наклонный')
 
+itgFontLib.setRussianNames( font )
+
 font.save (destfile)
