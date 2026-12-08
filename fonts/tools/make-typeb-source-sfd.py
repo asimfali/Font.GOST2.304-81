@@ -23,6 +23,7 @@ import re
 import sys
 
 import itgFontLib
+import typeb_glyphs
 
 D = 140.0          # Type B stroke / grid step
 D_A = 100.0        # Type A stroke / grid step
@@ -75,166 +76,8 @@ GRK_LOWER = {
 UPPER_DEFAULT = 6
 LOWER_DEFAULT = 5
 
-# --------------------------------------------------------------------------
-# Type B digits, constructed on the GOST 2.304-81 grid (one cell = d).
-# The box is 5d x 10d; all coordinates below are in d and describe the
-# CENTRE LINE of the d-thick stroke (so the outer contour is d/2 further).
-#
-#  0  ellipse 2.5d x 5d outside, 1.5d x 4d counter, centre line 2d x 4.5d
-#  2  head R=2.5d outside (centre line R=2d), diagonal, bottom shelf
-#  3  top/bottom shelves, right side with R=1.5d outside corners, middle bar
-#  4  closed triangular counter: right stem, middle shelf, diagonal
-#  5  top shelf, left stem, middle shelf, lower-right R=1.5d corner
-#  6  bowl R=2.5d outside (centre line R=2d), straight arm tangent to bowl
-#  7  short left stem, shelf, diagonal (no crossbar)
-#  8  two bowls R=2.5d outside (centre line R=2d), 2d waist bar
-#  9  bowl + tangent arm, mirror of 6
-#  1  slanted flag, stem, no base; box 3d wide
-
-
-def _pt ( x, y ) :
-	return ( x * D, y * D )
-
-
-def _arcSegments ( cx, cy, rx, ry, a0, a1 ) :
-	count = max( 1, int( math.ceil( abs( a1 - a0 ) / 90.0 ) ) )
-	out = []
-	for i in range( count ) :
-		a = a0 + ( a1 - a0 ) * i / count
-		b = a0 + ( a1 - a0 ) * ( i + 1 ) / count
-		ar = math.radians( a )
-		br = math.radians( b )
-		p1x = cx + rx * math.cos( ar )
-		p1y = cy + ry * math.sin( ar )
-		p2x = cx + rx * math.cos( br )
-		p2y = cy + ry * math.sin( br )
-		k = 4.0 / 3.0 * math.tan( ( br - ar ) / 4.0 )
-		c1x = p1x - k * rx * math.sin( ar )
-		c1y = p1y + k * ry * math.cos( ar )
-		c2x = p2x + k * rx * math.sin( br )
-		c2y = p2y - k * ry * math.cos( br )
-		out.append( ( _pt( c1x, c1y ), _pt( c2x, c2y ), _pt( p2x, p2y ) ) )
-	return out
-
-
-def _start ( x, y ) :
-	return [ ( 'm', _pt( x, y ) ) ]
-
-
-def _line ( cmds, x, y ) :
-	cmds.append( ( 'l', _pt( x, y ) ) )
-
-
-def _arc ( cmds, cx, cy, rx, ry, a0, a1 ) :
-	for segment in _arcSegments( cx, cy, rx, ry, a0, a1 ) :
-		cmds.append( ( 'c', segment ) )
-
-
-def _ellipse ( cx, cy, rx, ry ) :
-	cmds = _start( cx + rx, cy )
-	_arc( cmds, cx, cy, rx, ry, 0, 360 )
-	cmds.append( ( 'close', None ) )
-	return cmds
-
-
-TANGENT_6 = ( 0.80, 3.56 )   # tangent point of the 6 arm on the bowl
-TANGENT_9 = ( 4.20, 6.44 )   # mirror point for 9
-
-
-def _digitContours () :
-	digits = {}
-
-	digits[ 'zero' ] = [ _ellipse( 2.5, 5.0, 2.0, 4.5 ) ]
-
-	digits[ 'eight' ] = [ _ellipse( 2.5, 2.5, 2.0, 2.0 ),
-		_ellipse( 2.5, 7.5, 2.0, 2.0 ) ]
-
-	cmds = _start( 0.5, 6.5 )
-	_line( cmds, 2.5, 9.5 )
-	_line( cmds, 2.5, 0.5 )
-	digits[ 'one' ] = [ cmds ]
-
-	# 2: head semicircle, diagonal and bottom shelf
-	cmds = _start( 0.5, 7.5 )
-	_arc( cmds, 2.5, 7.5, 2.0, 2.0, 180, -30 )
-	_line( cmds, 0.5, 0.5 )
-	_line( cmds, 4.5, 0.5 )
-	digits[ 'two' ] = [ cmds ]
-
-	# 3: top bar, small-radius right side, bottom bar, middle bar
-	cmds = _start( 0.5, 9.5 )
-	_line( cmds, 2.5, 9.5 )
-	_arc( cmds, 2.5, 7.5, 2.0, 2.0, 90, 0 )
-	_line( cmds, 4.5, 2.5 )
-	_arc( cmds, 2.5, 2.5, 2.0, 2.0, 0, -90 )
-	_line( cmds, 2.5, 0.5 )
-	_line( cmds, 0.5, 0.5 )
-	bar = _start( 2.5, 5.0 )
-	_line( bar, 4.5, 5.0 )
-	digits[ 'three' ] = [ cmds, bar ]
-
-	# 4: closed triangular counter (stem, diagonal, shelf)
-	cmds = _start( 4.5, 0.5 )
-	_line( cmds, 4.5, 9.5 )
-	_line( cmds, 0.5, 5.0 )
-	_line( cmds, 4.5, 5.0 )
-	digits[ 'four' ] = [ cmds ]
-
-	# 5: top bar, left stem, middle bar, small-radius lower right, bottom bar
-	cmds = _start( 4.5, 9.5 )
-	_line( cmds, 0.5, 9.5 )
-	_line( cmds, 0.5, 5.0 )
-	_line( cmds, 4.5, 5.0 )
-	_line( cmds, 4.5, 2.5 )
-	_arc( cmds, 2.5, 2.5, 2.0, 2.0, 0, -90 )
-	_line( cmds, 2.5, 0.5 )
-	_line( cmds, 0.5, 0.5 )
-	digits[ 'five' ] = [ cmds ]
-
-	# 6: bowl + arm tangent to the bowl
-	bowl = _ellipse( 2.5, 3.0, 2.0, 2.5 )
-	cmds = _start( 4.5, 9.5 )
-	_line( cmds, 4.5, 9.0 )
-	_arc( cmds, 4.5, 5.0, 4.0, 4.0, 90, 180 )
-	_line( cmds, 1.0, 4.8 )
-	digits[ 'six' ] = [ bowl, cmds ]
-
-	# 7: short left stem, shelf, diagonal
-	cmds = _start( 0.5, 8.5 )
-	_line( cmds, 0.5, 9.5 )
-	_line( cmds, 4.5, 9.5 )
-	_line( cmds, 1.5, 0.5 )
-	digits[ 'seven' ] = [ cmds ]
-
-	# 9: bowl + tangent arm (mirror of 6)
-	bowl = _ellipse( 2.5, 7.0, 2.0, 2.5 )
-	cmds = _start( 0.5, 0.5 )
-	_line( cmds, 0.5, 1.0 )
-	_arc( cmds, 0.5, 5.0, 4.0, 4.0, 270, 360 )
-	_line( cmds, 4.0, 5.2 )
-	digits[ 'nine' ] = [ bowl, cmds ]
-
-	return digits
-
-
-def buildDigits ( font ) :
-	for name, contours in _digitContours().items() :
-		glyph = font[ name ]
-		pen = glyph.glyphPen( replace = True )
-		for cmds in contours :
-			for command, value in cmds :
-				if command == 'm' :
-					pen.moveTo( value )
-				elif command == 'l' :
-					pen.lineTo( value )
-				elif command == 'c' :
-					pen.curveTo( *value )
-			if cmds and cmds[ -1 ][ 0 ] == 'close' :
-				pen.closePath()
-			else :
-				pen.endPath()
-		pen = None
-		glyph.width = int( 5 * D if name == 'one' else 7 * D )
+# Digits, Cyrillic (А-Я, а-я, Ё, ё), and Latin (A-Z, a-z) are built directly
+# on the GOST 2.304-81 Type B grid in typeb_glyphs.py.
 
 def is_cyrillic_upper ( ch ) :
 	return ( 0x400 <= ord(ch) <= 0x52F )
@@ -396,8 +239,8 @@ for glyph in font.glyphs() :
 	xmaps[ name ] = ( scale, offset )
 	glyph.width = int( round( inkWidth + 2.0 * D ) )
 
-# Digits are built from the GOST type B grid, not from the type A skeletons.
-buildDigits( font )
+# Digits, Cyrillic, and Latin letters are built from the GOST 2.304-81 Type B grid.
+typeb_glyphs.buildTypeBGlyphs( font )
 
 font.strokewidth = D
 font.fontname = 'GOST2.304-81TypeB'
