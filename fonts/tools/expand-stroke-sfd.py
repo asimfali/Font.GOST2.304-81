@@ -17,8 +17,11 @@ for glyph in font.glyphs():
 	glyph.unlinkRef ()
 	glyph.unlinkRmOvrlpSave = False
 
+# Stroke width is a font property: 100 for type A (h/14), 140 for type B (h/10).
+strokeWidth = font.strokewidth
+
 for glyph in font.glyphs():
-	glyph.stroke ('circular', 100, 'round', 'round', [])
+	glyph.stroke ('circular', strokeWidth, 'round', 'round', [])
 	glyph.removeOverlap ()
 	glyph.correctDirection ()
 	glyph.simplify (0.4, ['smoothcurves', 'removesingletonpoints', 'ignoreextrema'])

@@ -136,7 +136,8 @@ for glyphUnicode, glyphname in accentedGlyphs:
 		glyph = font.createChar( glyphUnicode, glyphname )
 
 # add 0-9, +-=() subscript, superscript
-subscriptScale = 10.0/14
+# Subscript scale follows the real font proportions: 10/14 for type A, 7/10 for type B.
+subscriptScale = float(font.os2_xheight) / float(font.os2_capheight)
 subscriptTransform = psMat.compose ( psMat.scale(subscriptScale), psMat.translate(0, -500) )
 subToSuperscriptTransform = psMat.translate(0, 1400)
 sourceUnicode = list(range(0x30, 0x3A)) + [0x002B, 0x2212, 0x003D, 0x0028, 0x0029]

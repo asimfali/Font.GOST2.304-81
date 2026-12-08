@@ -7,7 +7,9 @@ all: fonts
 ###
 
 FONTPRJDIR         ?=
-FONT               := GOST2.304-81TypeA
+# Font project to build; override on the command line, e.g.
+#   make -C fonts FONT=GOST2.304-81TypeB ttf
+FONT               ?= GOST2.304-81TypeA
 FONTSSRCDIR        := $(FONTPRJDIR)sources
 FONTSOUTPUTDIR     := $(FONTPRJDIR)bin
 FONTSAUXDIR        := $(FONTPRJDIR)obj
@@ -209,6 +211,15 @@ $(eval $(call copyFilesToZIP,$(fontsTARGET),$(foreach target,ttf ttc woff otf ps
 
 fonts: $(fontsTARGET) | ttf ttc woff otf pstype0 pstype1
 	$(pushDeploymentArtifact)
+
+# build a single type (Regular and Slanted) by overriding FONT
+typea:
+	$(MAKE) FONT=GOST2.304-81TypeA ttf
+
+typeb:
+	$(MAKE) FONT=GOST2.304-81TypeB ttf
+
+.PHONY: typea typeb
 
 clean::
 	rm -rf $(FONTSAUXDIR)

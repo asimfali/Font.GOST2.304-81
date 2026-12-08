@@ -43,13 +43,10 @@ for glyph in font.selection.byGlyphs:
 	glyph.round ()
 	glyph.canonicalStart()
 
-font.fullname += " Slanted"
+font.fullname += " Italic"
+# The PostScript name must differ from the Regular's: same names make programs keep one font.
+font.fontname += "-Italic"
 font.appendSFNTName ('English (US)', 'SubFamily', 'Italic')
 font.appendSFNTName (0x419, 'SubFamily', 'Наклонный')
-
-for name in font.sfnt_names:
-	if name[1] == 'Fullname':
-		font.appendSFNTName (name[0], name[1], 
-			name[2] + ' ' + [iname[2] for iname in font.sfnt_names if (iname[0] == name[0]) and (iname[1] == 'SubFamily')][0])
 
 font.save (destfile)
