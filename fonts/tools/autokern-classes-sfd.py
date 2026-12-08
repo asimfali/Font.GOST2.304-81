@@ -2,6 +2,7 @@
 # -*- coding: utf-8 -*-
 
 import fontforge, psMat
+from functools import reduce
 import sys, os, re, math
 from itertools import groupby
 import collections
@@ -14,6 +15,8 @@ font = fontforge.open (sourcefile)
 itgFontLib.fontPreProcessing( font )
 
 kernLookup = 'common_kerning'
+# Newer FontForge does not create the lookup implicitly: make it here.
+font.addLookup(kernLookup, 'gpos_pair', None, (('kern', (('DFLT', ('dflt',)),)),))
 kernSize = 200
 minKern = 40
 classDiff = 10
@@ -26,7 +29,7 @@ def kernOffsetPostProcessing ( offset ):
 def glyphNamesInRange ( font, unicodeRange ):
 	return [ font[ code ].glyphname for code in unicodeRange if code in font ]
 
-digits = [ font[ code ].glyphname for code in xrange(0x30, 0x3A) ]
+digits = [ font[ code ].glyphname for code in range(0x30, 0x3A) ]
 allDigits = digits + [ 'three.alt', 'zero.slash' ]
 allDigitsSub = [ glyphname + '.sub' for glyphname in allDigits ]
 allDigitsSup = [ glyphname + '.sup' for glyphname in allDigits ]
@@ -43,14 +46,14 @@ percents = [ 'percent', 'perthousand', 'uni2031' ]
 leftBrackets = glyphNamesInRange( font, ( 0x0028, 0x005B, 0x007B ) )
 rightBrackets = glyphNamesInRange( font, ( 0x0029, 0x005D, 0x007D ) )
 
-latinCapitalLetters = glyphNamesInRange( font, xrange( font['A'].unicode, font['Z'].unicode + 1 ) )
+latinCapitalLetters = glyphNamesInRange( font, range( font['A'].unicode, font['Z'].unicode + 1 ) )
 latinAllCapitalLetters = latinCapitalLetters + [
 	'AE', 'Oslash', 'OE', 'Lslash',
 	'Aacute', 'Eacute', 'Iacute', 'Oacute', 'Odieresis', 'Ohungarumlaut', 'Uacute', 'Adieresis', 'Udieresis', 'Uhungarumlaut', 'Aogonek',
 	'Cacute', 'Eogonek', 'Nacute', 'Sacute', 'Zdotaccent', 'Zacute', 'Acircumflex', 'Abreve', 'Icircumflex', 'Scommabelow',
 	'Tcommabelow', 'Ccaron', 'Dcaron', 'Ecaron', 'Lacute', 'Lcaron', 'Ncaron', 'Ocircumflex', 'Rcaron', 'Racute', 'Scaron', 'Tcaron', 'Uring', 'Yacute', 'Zcaron']
 
-latinSmallLetters = glyphNamesInRange( font, xrange( font['a'].unicode, font['z'].unicode + 1 ) )
+latinSmallLetters = glyphNamesInRange( font, range( font['a'].unicode, font['z'].unicode + 1 ) )
 latinAllSmallLetters = latinSmallLetters + glyphNamesInRange( font, [ 0x0237 ] ) + [
 	'germandbls', 'ae', 'oslash', 'oe', 'dotlessi', 'lslash',
 	'aacute', 'eacute', 'iacute', 'oacute', 'odieresis', 'ohungarumlaut', 'uacute', 'adieresis', 'udieresis', 'uhungarumlaut', 'aogonek',
@@ -60,16 +63,16 @@ latinAllSmallLetters = latinSmallLetters + glyphNamesInRange( font, [ 0x0237 ] )
 latinLetters = latinCapitalLetters + latinSmallLetters
 latinAllLetters = latinAllCapitalLetters + latinAllSmallLetters
 
-cyrCapitalLetters = glyphNamesInRange( font, range( 0x0410, 0x042F + 1 ) + [ 0x0401 ] )
+cyrCapitalLetters = glyphNamesInRange( font, list(range( 0x0410, 0x042F + 1 )) + [ 0x0401 ])
 cyrAllCapitalLetters =  cyrCapitalLetters
-cyrSmallLetters = glyphNamesInRange( font, range( 0x0430, 0x044F + 1 ) + [ 0x0451 ] )
+cyrSmallLetters = glyphNamesInRange( font, list(range( 0x0430, 0x044F + 1 )) + [ 0x0451 ])
 cyrAllSmallLetters = cyrSmallLetters
 cyrLetters = cyrCapitalLetters + cyrSmallLetters
 cyrAllLetters = cyrAllCapitalLetters + cyrAllSmallLetters
 
-greekCapitalLetters = glyphNamesInRange( font, xrange( 0x0391, 0x03A9 + 1 ) )
+greekCapitalLetters = glyphNamesInRange( font, range( 0x0391, 0x03A9 + 1 ) )
 greekAllCapitalLetters =  greekCapitalLetters
-greekSmallLetters = glyphNamesInRange( font, xrange( 0x03B1, 0x03C9 + 1 ) )
+greekSmallLetters = glyphNamesInRange( font, range( 0x03B1, 0x03C9 + 1 ) )
 greekAllSmallLetters = greekSmallLetters
 greekLetters = greekCapitalLetters + greekSmallLetters
 greekAllLetters = greekAllCapitalLetters + greekAllSmallLetters
@@ -89,45 +92,43 @@ font.italicangle = 0
 
 font.addKerningClass(
 	kernLookup, 'numbers_kerning', kernSize, classDiff,
-	allDigits + digitSeparators,
-	allDigits + digitSeparators + allDigitsSub + allDigitsSup + ordGlyphs + percents + degree + primes + rightBrackets,
+	tuple( allDigits + digitSeparators ),
+	tuple( allDigits + digitSeparators + allDigitsSub + allDigitsSup + ordGlyphs + percents + degree + primes + rightBrackets ),
 	onlyCloser, True
 )
 font.addKerningClass(
 	kernLookup, 'latin_kerning', kernSize, classDiff,
-	latinAllLetters,
-	latinAllLetters + punctuation + allDigits + allDigitsSub + allDigitsSup + primes + rightBrackets,
+	tuple( latinAllLetters ),
+	tuple( latinAllLetters + punctuation + allDigits + allDigitsSub + allDigitsSup + primes + rightBrackets ),
 	onlyCloser, True
 )
 font.addKerningClass(
 	kernLookup, 'cyr_kerning', kernSize, classDiff,
-	cyrAllLetters,
-	cyrAllLetters + punctuation + rightBrackets,
+	tuple( cyrAllLetters ),
+	tuple( cyrAllLetters + punctuation + rightBrackets ),
 	onlyCloser, True
 )
 font.addKerningClass(
 	kernLookup, 'brackets_kerning', kernSize, classDiff,
-	leftBrackets,
-	allDigits + allLetters,
+	tuple( leftBrackets ),
+	tuple( allDigits + allLetters ),
 	onlyCloser, True
 )
 font.addKerningClass(
 	kernLookup, 'greek_kerning', kernSize, classDiff,
-	greekAllLetters,
-	punctuation + allDigitsSub + allDigitsSup + primes + rightBrackets,
+	tuple( greekAllLetters ),
+	tuple( punctuation + allDigitsSub + allDigitsSup + primes + rightBrackets ),
 	onlyCloser, True
 )
 #font.addKerningClass(
 #	kernLookup, 'numr_kerning', kernSize, classDiff,
 #	allDigitsNumr,
 #	allDigitsNumr + [ 'fraction' ],
-#	onlyCloser, True
 #)
 #font.addKerningClass(
 #	kernLookup, 'frac_kerning', kernSize, classDiff,
 #	allDigitsDnom + [ 'fraction' ],
 #	allDigitsDnom,
-#	onlyCloser, True
 #)
 
 KerningClass = collections.namedtuple( 'KerningClass', [ 'glyphs', 'offsets' ] )
@@ -155,7 +156,7 @@ for subtable in font.getLookupSubtables( kernLookup ):
 		glyphClasses = reduceDupClasses ( [ 
 			KerningClass(
 				glyphs = cl, 
-				offsets = [ clKern[2][offsetIndex] for offsetIndex in xrange( i * len( clKern[1] ), ( i + 1 ) * len( clKern[1] ) ) ]
+				offsets = [ clKern[2][offsetIndex] for offsetIndex in range( i * len( clKern[1] ), ( i + 1 ) * len( clKern[1] ) ) ]
 			) for i, cl in enumerate( clKern[0] )
 		] )
 		font.alterKerningClass(
@@ -168,7 +169,7 @@ for subtable in font.getLookupSubtables( kernLookup ):
 		glyphClasses = reduceDupClasses( [ 
 			KerningClass(
 				glyphs = cl, 
-				offsets = [ clKern[2][offsetIndex] for offsetIndex in xrange( i, len( clKern[2] ), len( clKern[1] ) ) ]
+				offsets = [ clKern[2][offsetIndex] for offsetIndex in range( i, len( clKern[2] ), len( clKern[1] ) ) ]
 			) for i, cl in enumerate( clKern[1] )
 		] )
 		font.alterKerningClass(
@@ -197,7 +198,10 @@ for glyph in font.glyphs():
 		glyph.layers[1] += glyph.background
 		glyph.layerrefs[1] += glyph.layerrefs[0]
 		glyph.layers[0] = fontforge.layer()
-font.removeLookup( kernLookup )
+try:
+	font.removeLookup( kernLookup )
+except OSError:
+	pass # the reopened source has no such lookup yet
 font.mergeFeature( tempFeatureFile )
 
 font.save (destfile)

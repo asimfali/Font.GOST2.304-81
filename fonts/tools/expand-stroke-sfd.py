@@ -11,10 +11,13 @@ destfile = sys.argv[2]
 font = fontforge.open (sourcefile)
 itgFontLib.fontPreProcessing( font )
 
+# Two passes: first every reference unlinked into its own contours (a glyph may reference one
+# processed later, and stroke() of a transformed reference doubles the width), then stroked.
 for glyph in font.glyphs():
-	if ( ( glyph.unlinkRmOvrlpSave ) or ( ( len( glyph.foreground ) > 0 ) and ( len( glyph.references ) > 0 ) ) ):
-		glyph.unlinkRef ()
-		glyph.unlinkRmOvrlpSave = False
+	glyph.unlinkRef ()
+	glyph.unlinkRmOvrlpSave = False
+
+for glyph in font.glyphs():
 	glyph.stroke ('circular', 100, 'round', 'round', [])
 	glyph.removeOverlap ()
 	glyph.correctDirection ()

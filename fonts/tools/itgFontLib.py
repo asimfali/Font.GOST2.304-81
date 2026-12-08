@@ -31,8 +31,8 @@ def scaleEM ( font, em ) :
 	capheight = font.os2_capheight
 	scale = em / font.em
 	font.em = em
-	font.os2_xheight = xheight * scale
-	font.os2_capheight = capheight * scale
+	font.os2_xheight = int(xheight * scale)
+	font.os2_capheight = int(capheight * scale)
 
 def resetGlyphNames ( font, names = 'AGL For New Fonts' ) :
 	for glyph in font :

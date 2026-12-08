@@ -89,7 +89,7 @@ for markData in [
 		for i in range(1, len(markData)):
 			if markData[i] not in font:
 				markGlyph = font.createMappedChar ( markData[i] )
-				markGlyph.width =  font.strokewidth + sourceGlyph.width - sourceGlyph.right_side_bearing - sourceGlyph.left_side_bearing
+				markGlyph.width = int(font.strokewidth + sourceGlyph.width - sourceGlyph.right_side_bearing - sourceGlyph.left_side_bearing)
 				markGlyph.addReference ( sourceGlyph.glyphname, psMat.translate( font.strokewidth / 2 - sourceGlyph.left_side_bearing, 0 ) )
 
 # build accented glyphs
@@ -139,9 +139,9 @@ for glyphUnicode, glyphname in accentedGlyphs:
 subscriptScale = 10.0/14
 subscriptTransform = psMat.compose ( psMat.scale(subscriptScale), psMat.translate(0, -500) )
 subToSuperscriptTransform = psMat.translate(0, 1400)
-sourceUnicode = range(0x30, 0x3A) + [0x002B, 0x2212, 0x003D, 0x0028, 0x0029]
-subUnicode = range(0x2080, 0x208F)
-superUnicode = [0x2070, 0x00B9, 0x00B2, 0x00B3] + range( 0x2074, 0x207F )
+sourceUnicode = list(range(0x30, 0x3A)) + [0x002B, 0x2212, 0x003D, 0x0028, 0x0029]
+subUnicode = list(range(0x2080, 0x208F))
+superUnicode = [0x2070, 0x00B9, 0x00B2, 0x00B3] + list(range( 0x2074, 0x207F ))
 copyGlyphs( font, sourceUnicode + [ 'zero.slash', 'three.alt' ], subUnicode + [ -1, -1 ], subscriptTransform, suffix = '.sub' )
 copyGlyphs( font, subUnicode + [ 'zero.slash.sub', 'three.alt.sub' ],
 	[ ( code, font[ sourceUnicode[i] ].glyphname + '.sup' ) for i, code in enumerate( superUnicode ) ] + [ 'zero.slash.sup', 'three.alt.sup' ],
