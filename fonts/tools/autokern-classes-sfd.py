@@ -15,7 +15,9 @@ font = fontforge.open (sourcefile)
 itgFontLib.fontPreProcessing( font )
 
 kernLookup = 'common_kerning'
-# Newer FontForge does not create the lookup implicitly: make it here.
+# Newer FontForge does not create the lookup implicitly: recreate it cleanly here.
+if kernLookup in font.gpos_lookups:
+	font.removeLookup(kernLookup)
 font.addLookup(kernLookup, 'gpos_pair', None, (('kern', (('DFLT', ('dflt',)),)),))
 kernSize = 200
 minKern = 40
@@ -90,34 +92,37 @@ for glyph in font.glyphs():
 	glyph.horizontalComponentItalicCorrection = 0
 font.italicangle = 0
 
+def existing ( names ):
+	return tuple( n for n in names if n in font )
+
 font.addKerningClass(
 	kernLookup, 'numbers_kerning', kernSize, classDiff,
-	tuple( allDigits + digitSeparators ),
-	tuple( allDigits + digitSeparators + allDigitsSub + allDigitsSup + ordGlyphs + percents + degree + primes + rightBrackets ),
+	existing( allDigits + digitSeparators ),
+	existing( allDigits + digitSeparators + allDigitsSub + allDigitsSup + ordGlyphs + percents + degree + primes + rightBrackets ),
 	onlyCloser, True
 )
 font.addKerningClass(
 	kernLookup, 'latin_kerning', kernSize, classDiff,
-	tuple( latinAllLetters ),
-	tuple( latinAllLetters + punctuation + allDigits + allDigitsSub + allDigitsSup + primes + rightBrackets ),
+	existing( latinAllLetters ),
+	existing( latinAllLetters + punctuation + allDigits + allDigitsSub + allDigitsSup + primes + rightBrackets ),
 	onlyCloser, True
 )
 font.addKerningClass(
 	kernLookup, 'cyr_kerning', kernSize, classDiff,
-	tuple( cyrAllLetters ),
-	tuple( cyrAllLetters + punctuation + rightBrackets ),
+	existing( cyrAllLetters ),
+	existing( cyrAllLetters + punctuation + rightBrackets ),
 	onlyCloser, True
 )
 font.addKerningClass(
 	kernLookup, 'brackets_kerning', kernSize, classDiff,
-	tuple( leftBrackets ),
-	tuple( allDigits + allLetters ),
+	existing( leftBrackets ),
+	existing( allDigits + allLetters ),
 	onlyCloser, True
 )
 font.addKerningClass(
 	kernLookup, 'greek_kerning', kernSize, classDiff,
-	tuple( greekAllLetters ),
-	tuple( punctuation + allDigitsSub + allDigitsSup + primes + rightBrackets ),
+	existing( greekAllLetters ),
+	existing( punctuation + allDigitsSub + allDigitsSup + primes + rightBrackets ),
 	onlyCloser, True
 )
 #font.addKerningClass(

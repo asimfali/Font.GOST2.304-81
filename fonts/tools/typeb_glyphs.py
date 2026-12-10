@@ -325,23 +325,20 @@ def cyrillicLowerGlyphs () :
 	r = R_LOW
 	g = {}
 
-	# а (w=5): rectilinear rounded bowl + full right vertical down to (4.5, 0.5)
-	g[ 'а' ] = ( 5, [
-		_leftBowl( 0.5, 0.5, 4.5, 6.5, r ),
-		_poly( ( 4.5, 5.0 ), ( 4.5, 0.5 ) ),
-		_rightBowl( 2.0, 3.5, 4.5, 6.5, r ) if False else _start( 3.0, 6.5 ),
-	] )
-	# Clean а: rounded-rect loop on left + right stem from top-right curve down to baseline
-	a_main = _start( 4.5, 0.5 )
-	_line( a_main, 4.5, 5.0 )
-	_arc( a_main, 3.0, 5.0, r, r, 0.0, 90.0 )
-	_line( a_main, 2.0, 6.5 )
-	_arc( a_main, 2.0, 5.0, r, r, 90.0, 180.0 )
-	_line( a_main, 0.5, 2.0 )
-	_arc( a_main, 2.0, 2.0, r, r, 180.0, 270.0 )
-	_line( a_main, 3.0, 0.5 )
-	_arc( a_main, 3.0, 2.0, r, r, -90.0, 0.0 )
-	g[ 'а' ] = ( 5, [ a_main ] )
+	# а (w=5.5): GOST 2.304-81 Type B single-story а (square top-right corner,
+	# rounded left bowl curving into right stem, and clear bottom-right tail)
+	a_bowl = _start( 2.75, 0.5 )
+	_line( a_bowl, 2.0, 0.5 )
+	_arc( a_bowl, 2.0, 2.0, r, r, 270.0, 180.0 )
+	_line( a_bowl, 0.5, 5.0 )
+	_arc( a_bowl, 2.0, 5.0, r, r, 180.0, 90.0 )
+	_line( a_bowl, 4.5, 6.5 )
+	_line( a_bowl, 4.5, 2.25 )
+	_arc( a_bowl, 2.75, 2.25, 1.75, 1.75, 0.0, -90.0 )
+	a_tail = _start( 4.5, 2.25 )
+	_line( a_tail, 4.5, 1.25 )
+	_arc( a_tail, 5.25, 1.25, 0.75, 0.75, 180.0, 270.0 )
+	g[ 'а' ] = ( 5.5, [ a_bowl, a_tail ] )
 
 	# б (w=5): lower bowl 0.5..4.5, 0.5..6.5 + top neck curving up-left to (0.5, 9.5)->(4.5, 9.5)
 	b_neck = _start( 2.0, 6.5 )
@@ -357,13 +354,16 @@ def cyrillicLowerGlyphs () :
 	_arc( v_top, 1.75, 7.75, 1.25, 1.25, 0.0, -90.0 )
 	g[ 'в' ] = ( 5, [ _roundedRect( 0.5, 0.5, 4.5, 6.5, r ), v_top ] )
 
-	# г (w=5): GOST italic/rectilinear г
-	g_c = _start( 0.5, 6.5 )
-	_line( g_c, 3.0, 6.5 )
-	_arc( g_c, 3.0, 5.0, r, r, 90.0, -25.0 )
-	_line( g_c, 0.5, 2.2 )
-	_line( g_c, 0.5, 0.5 )
-	_line( g_c, 4.5, 0.5 )
+	# г (w=5): GOST 2.304-81 Type B lowercase г (smooth top/bottom arches connected
+	# by a single diagonal from upper-right to lower-left, per GOST Черт. 15/16)
+	g_c = _start( 0.50, 6.00 )
+	_cubic( g_c, 1.04, 6.33, 1.70, 6.50, 2.50, 6.50 )
+	_cubic( g_c, 3.47, 6.50, 4.50, 6.09, 4.50, 5.33 )
+	_cubic( g_c, 4.50, 4.90, 4.34, 4.59, 4.02, 4.39 )
+	_line( g_c, 0.96, 2.50 )
+	_cubic( g_c, 0.65, 2.31, 0.50, 2.03, 0.50, 1.67 )
+	_cubic( g_c, 0.50, 0.83, 1.39, 0.50, 2.50, 0.50 )
+	_cubic( g_c, 3.28, 0.50, 3.96, 0.67, 4.50, 1.00 )
 	g[ 'г' ] = ( 5, [ g_c ] )
 
 	# д (w=5): tall 10d cursive-rectilinear д
@@ -1178,6 +1178,88 @@ def symbolGlyphs ( lat_up ) :
 		_arrowHead( 3.0, 1.0, 0.0, -1.0, 2.2, 0.9 ),
 	] )
 
+	# ГОСТ 2.305-2008 / 2.316-2008: Развёрнуто (Unfolded) and Повёрнуто (Rotated)
+	# Развёрнуто (U+E001): circle + bottom horizontal tangent arrow pointing right
+	unfolded = ( 10, [
+		_circle( 3.75, 5.25, 3.25 ),
+		_poly( ( 3.75, 2.0 ), ( 9.5, 2.0 ) ),
+		_arrowHead( 9.5, 2.0, 1.0, 0.0, 1.8, 1.5 ),
+	] )
+	g[ '\uE001' ] = unfolded
+
+	# Повёрнуто (↺ U+21BA, ⟲ U+27F2, U+E002): circle + downward CCW arrow on the left
+	rotated_ccw = ( 10.75, [
+		_circle( 6.25, 5.0, 4.0 ),
+		_poly( ( 0.5, 6.6 ), ( 2.25, 5.0 ), ( 4.0, 6.6 ) ),
+	] )
+	g[ '\u21BA' ] = rotated_ccw
+	g[ '\u27F2' ] = rotated_ccw
+	g[ '\uE002' ] = rotated_ccw
+
+	# Повёрнуто по часовой (↻ U+21BB, ⟳ U+27F3): circle + downward CW arrow on the right
+	rotated_cw = ( 10.75, [
+		_circle( 4.5, 5.0, 4.0 ),
+		_poly( ( 6.75, 6.6 ), ( 8.5, 5.0 ), ( 10.25, 6.6 ) ),
+	] )
+	g[ '\u21BB' ] = rotated_cw
+	g[ '\u27F3' ] = rotated_cw
+
+	# ГОСТ 2.312-72 / ISO 2553: Welding fillet leg symbols (все виды катетов сварки)
+	# Primary GOST 2.312-72 fillet leg (right angle bottom-left): ◺ (U+25FA)
+	weld_bl = _poly( ( 0.5, 7.0 ), ( 0.5, 1.0 ), ( 6.5, 1.0 ), ( 0.5, 7.0 ) )
+	g[ '\u25FA' ] = ( 7, [ weld_bl ] )
+
+	# Mirrored fillet leg (right angle bottom-right): ◿ (U+25FF) and ⊿ (U+22BF)
+	weld_br = _poly( ( 6.5, 7.0 ), ( 6.5, 1.0 ), ( 0.5, 1.0 ), ( 6.5, 7.0 ) )
+	g[ '\u25FF' ] = ( 7, [ weld_br ] )
+	g[ '\u22BF' ] = ( 7, [ weld_br ] )
+
+	# Under-reference-line fillet legs (right angle top-left ◸ U+25F8, top-right ◹ U+25F9)
+	weld_tl = _poly( ( 0.5, 1.0 ), ( 0.5, 7.0 ), ( 6.5, 7.0 ), ( 0.5, 1.0 ) )
+	g[ '\u25F8' ] = ( 7, [ weld_tl ] )
+
+	weld_tr = _poly( ( 6.5, 1.0 ), ( 6.5, 7.0 ), ( 0.5, 7.0 ), ( 6.5, 1.0 ) )
+	g[ '\u25F9' ] = ( 7, [ weld_tr ] )
+
+	# Flat / flush fillet weld (U+E010): ◺ + parallel flat-finish bar along hypotenuse
+	g[ '\uE010' ] = ( 8.5, [
+		weld_bl,
+		_poly( ( 1.8, 8.3 ), ( 7.8, 2.3 ) ),
+	] )
+
+	# Convex fillet weld (U+E011): ◺ + convex arc over hypotenuse
+	w_conv = _start( 1.4, 7.9 )
+	_cubic( w_conv, 3.8, 7.3, 6.8, 4.3, 7.4, 1.9 )
+	g[ '\uE011' ] = ( 8.5, [ weld_bl, w_conv ] )
+
+	# Concave fillet weld (U+E012): ◺ + concave arc over hypotenuse
+	w_conc = _start( 2.2, 8.7 )
+	_cubic( w_conc, 3.4, 5.7, 5.2, 3.9, 8.2, 2.7 )
+	g[ '\uE012' ] = ( 9, [ weld_bl, w_conc ] )
+
+	# Double-sided symmetric fillet weld (U+E013): upper + lower leg on shared baseline
+	weld_dbl_up = _poly( ( 0.5, 9.0 ), ( 0.5, 5.0 ), ( 4.5, 5.0 ), ( 0.5, 9.0 ) )
+	weld_dbl_dn = _poly( ( 0.5, 1.0 ), ( 0.5, 5.0 ), ( 4.5, 5.0 ), ( 0.5, 1.0 ) )
+	g[ '\uE013' ] = ( 5.5, [ weld_dbl_up, weld_dbl_dn ] )
+
+	# Field / site weld flag (U+E014, ГОСТ 2.312-72 — монтажный шов)
+	g[ '\uE014' ] = ( 6, [
+		_poly( ( 0.5, 0.5 ), ( 0.5, 9.5 ) ),
+		_poly( ( 0.5, 9.5 ), ( 5.5, 7.5 ), ( 0.5, 5.5 ) ),
+	] )
+
+	# Open-contour weld (U+E015, ГОСТ 2.312-72 — шов по незамкнутой линии)
+	w_open = _start( 5.0, 7.6 )
+	_arc( w_open, 3.5, 5.0, 3.0, 3.0, 60.0, 300.0 )
+	g[ '\uE015' ] = ( 6.5, [ w_open ] )
+
+	# Unequal-leg fillet welds (неравнокатетные швы): tall (U+E016) and wide (U+E017)
+	weld_tall = _poly( ( 0.5, 8.5 ), ( 0.5, 1.0 ), ( 5.0, 1.0 ), ( 0.5, 8.5 ) )
+	g[ '\uE016' ] = ( 5.5, [ weld_tall ] )
+
+	weld_wide = _poly( ( 0.5, 5.5 ), ( 0.5, 1.0 ), ( 8.0, 1.0 ), ( 0.5, 5.5 ) )
+	g[ '\uE017' ] = ( 8.5, [ weld_wide ] )
+
 	# Slash / (Черт. 22 #42), Brackets [ ] (#40), Parens ( ) (#41), Radical √ (#37)
 	g[ '/' ] = ( 5, [ _poly( ( 0.5, 0.5 ), ( 4.5, 9.5 ) ) ] )
 	g[ '[' ] = ( 3, [ _poly( ( 2.5, 9.5 ), ( 0.5, 9.5 ), ( 0.5, 0.5 ), ( 2.5, 0.5 ) ) ] )
@@ -1266,6 +1348,25 @@ def buildTypeBGlyphs ( font ) :
 		0x2334,  # ⌴ counterbore
 		0x2335,  # ⌵ countersink
 		0x21A7,  # ↧ depth
+		0x21BA,  # ↺ rotated CCW (Повёрнуто, ГОСТ 2.305)
+		0x21BB,  # ↻ rotated CW (Повёрнуто по часовой)
+		0x27F2,  # ⟲ rotated CCW alias
+		0x27F3,  # ⟳ rotated CW alias
+		0x22BF,  # ⊿ right triangle (катет сварки, зеркальный)
+		0x25F8,  # ◸ upper-left right triangle (катет под полкой)
+		0x25F9,  # ◹ upper-right right triangle (катет под полкой)
+		0x25FA,  # ◺ lower-left right triangle (основной катет, ГОСТ 2.312-72)
+		0x25FF,  # ◿ lower-right right triangle (катет)
+		0xE001,  # Развёрнуто (ГОСТ 2.305 / 2.316)
+		0xE002,  # Повёрнуто (PUA alias next to U+E001)
+		0xE010,  # Катет плоский / усиление снять (ГОСТ 2.312-72)
+		0xE011,  # Катет выпуклый
+		0xE012,  # Катет вогнутый
+		0xE013,  # Двухсторонний симметричный катет
+		0xE014,  # Монтажный шов (флажок, ГОСТ 2.312-72)
+		0xE015,  # Шов по незамкнутой линии (ГОСТ 2.312-72)
+		0xE016,  # Неравнокатетный шов (высокий)
+		0xE017,  # Неравнокатетный шов (широкий)
 	)
 	for cp in ensure_cps :
 		if cp not in by_unicode :

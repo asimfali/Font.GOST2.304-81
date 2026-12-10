@@ -242,6 +242,53 @@ for glyph in font.glyphs() :
 # Digits, Cyrillic, and Latin letters are built from the GOST 2.304-81 Type B grid.
 typeb_glyphs.buildTypeBGlyphs( font )
 
+# Prune unneeded Latin-1 accented, Latin Extended A/B, and combining/spacing diacritics
+# so Type B stays compact while keeping full Russian, Latin, Greek, digits, punctuation,
+# math, ESKD/GD&T, welding, and unfolded/rotated symbols.
+KEEP_LATIN1 = {
+	0x00A0,  # nbspace
+	0x00A7,  # §
+	0x00AB,  # «
+	0x00AC,  # ¬
+	0x00B0,  # °
+	0x00B1,  # ±
+	0x00B2,  # ²
+	0x00B3,  # ³
+	0x00B5,  # µ
+	0x00B7,  # ·
+	0x00B9,  # ¹
+	0x00BB,  # »
+	0x00BC,  # ¼
+	0x00BD,  # ½
+	0x00BE,  # ¾
+	0x00D7,  # ×
+	0x00D8,  # Ø
+	0x00F7,  # ÷
+}
+KEEP_UNENCODED = { '.notdef', '.null', 'nonmarkingreturn', 'three.alt', 'zero.slash' }
+
+def _keep_typeb_glyph ( glyph ) :
+	cp = glyph.unicode
+	if cp < 0 :
+		return glyph.glyphname in KEEP_UNENCODED
+	if 0x0020 <= cp <= 0x007E :
+		return True
+	if cp in KEEP_LATIN1 :
+		return True
+	if ( 0x0391 <= cp <= 0x03A9 ) or ( 0x03B1 <= cp <= 0x03C9 ) :
+		return True
+	if cp in ( 0x0401, 0x0451 ) or ( 0x0410 <= cp <= 0x044F ) :
+		return True
+	if 0x2000 <= cp <= 0x2BFF :
+		return True
+	if 0xE000 <= cp <= 0xE0FF :
+		return True
+	return False
+
+for glyph in list( font.glyphs() ) :
+	if not _keep_typeb_glyph( glyph ) :
+		font.removeGlyph( glyph )
+
 font.strokewidth = D
 font.fontname = 'GOST2.304-81TypeB'
 font.fullname = 'GOST 2.304-81 Type B'
