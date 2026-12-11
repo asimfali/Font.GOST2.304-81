@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>GOST 2.304-81 Type B — проверка начертаний и символов</title>
+<style>
+  @font-face {
+    font-family: "GOST Type B Local";
+    src: url("../../fonts/bin/ttf/GOST2.304-81TypeB-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "GOST Type B Local";
+    src: url("../../fonts/bin/ttf/GOST2.304-81TypeB-Slanted.ttf") format("truetype");
+    font-weight: 400;
+    font-style: italic;
+  }
+  @font-face {
+    font-family: "GOST Type B Local";
+    src: url("../../fonts/bin/ttf/GOST2.304-81TypeB-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "GOST Type B Local";
+    src: url("../../fonts/bin/ttf/GOST2.304-81TypeB-BoldSlanted.ttf") format("truetype");
+    font-weight: 700;
+    font-style: italic;
+  }
+  body { font-family: system-ui, sans-serif; max-width: 1100px; margin: 24px auto; padding: 0 20px; color: #111; }
+  .toolbar { position: sticky; top: 0; background: #fff; padding: 12px 0; border-bottom: 1px solid #ddd; display: flex; gap: 12px; align-items: center; }
+  button { padding: 8px 16px; font-size: 16px; cursor: pointer; border: 1px solid #888; background: #f5f5f5; border-radius: 6px; }
+  button.active { background: #111; color: #fff; border-color: #111; }
+  #sample {
+    font-family: "GOST Type B Local", sans-serif;
+    font-size: 40px;
+    line-height: 1.55;
+    margin-top: 20px;
+    white-space: pre-wrap;
+    outline: none;
+  }
+  #sample.bold { font-weight: 700; }
+  #sample.italic { font-style: italic; }
+  .label { font-family: system-ui, sans-serif; font-size: 13px; color: #666; display: block; margin-top: 18px; font-weight: 400; font-style: normal; }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <button id="btnBold" onclick="toggle('bold', this)"><b>B (Жирный)</b></button>
+    <button id="btnItalic" onclick="toggle('italic', this)"><i>I (Наклонный)</i></button>
+    <label>Размер: <input type="range" min="20" max="72" value="40" oninput="document.getElementById('sample').style.fontSize=this.value+'px';document.getElementById('sz').textContent=this.value+'px'"> <span id="sz">40px</span></label>
+    <span style="color:#666;font-size:13px;">Текст ниже можно редактировать прямо на странице</span>
+  </div>
+
+  <div id="sample" contenteditable="true">
+<span class="label" contenteditable="false">Размеры и допуски</span>0123456789  1880  Ø125±0,05  ⌀40 H7  45°30′15″  М12×1,5  50⁺⁰,¹₋₀,₂  □25
+<span class="label" contenteditable="false">Шероховатость (ГОСТ 2.309-73: U+E020..U+E025)</span>&#xE020;  &#xE021;  &#xE022;    &#xE023;  &#xE024;  &#xE025;    &#xE020; Ra 6,3   &#xE021; Ra 3,2   &#xE022; Rz 40
+<span class="label" contenteditable="false">Сварка (ГОСТ 2.312-72)</span>◺  ◿  ⊿  ◸  ◹    &#xE010;  &#xE011;  &#xE012;  &#xE013;  &#xE014;  &#xE015;  &#xE016;  &#xE017;
+<span class="label" contenteditable="false">Развёрнуто / Повёрнуто</span>&#xE001;  &#xE002;  ↺  ↻  ⟲  ⟳
+<span class="label" contenteditable="false">Допуски формы и расположения / Отверстия</span>⏤ ⏥ ○ ⌭ ⌖ ◎ ⌯ ⌒ ⌓ ⫽ ↗ ⌰ ⊥ ∥ ∠ ∡ ⌲ □   Ⓜ Ⓛ Ⓟ Ⓕ Ⓔ   ⌴ ⌵ ↧
+<span class="label" contenteditable="false">Кириллица и латиница</span>АБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ Ё
+абвгдежзийклмнопрстуфхцчшщъыьэюя ё
+ABCDEFGHIJKLMNOPQRSTUVWXYZ  abcdefghijklmnopqrstuvwxyz
+  </div>
+
+<script>
+function toggle(cls, btn) {
+  document.getElementById('sample').classList.toggle(cls);
+  btn.classList.toggle('active');
+}
+</script>
+</body>
+</html>

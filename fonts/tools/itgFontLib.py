@@ -56,6 +56,8 @@ def setRussianNames ( font ) :
 	def ru ( value ) :
 		return ( value.replace( 'GOST', 'ГОСТ' )
 			.replace( 'Type A', 'Тип А' ).replace( 'Type B', 'Тип Б' )
+			.replace( 'Bold Italic', 'Полужирный наклонный' )
+			.replace( 'Bold', 'Полужирный' )
 			.replace( 'Regular', 'Обычный' ).replace( 'Italic', 'Наклонный' ) )
 
 	font.appendSFNTName( 'Russian', 'Family', ru( family ) )

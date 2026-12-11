@@ -33,10 +33,12 @@ FONTFORGE          ?= fontforge \
 	-nosplash
 ifeq ($(OS),Windows_NT)
 PY                 ?= ffpython
+TTFAUTOHINT_BIN    ?= $(FONTSTOOLSDIR)/ttfautohint
 else
-PY                 ?= python
+PY                 ?= python3
+TTFAUTOHINT_BIN    ?= ttfautohint
 endif
-TTFAUTOHINT        ?= $(FONTSTOOLSDIR)/ttfautohint \
+TTFAUTOHINT        ?= $(TTFAUTOHINT_BIN) \
 	--hinting-range-min=8 --hinting-range-max=88 --hinting-limit=220 --increase-x-height=22 \
 	--windows-compatibility \
 	--composites \
@@ -77,6 +79,23 @@ $(SLANTEDFONTSFD): $(FULLSTROKEDFONTSFD) $(FFBUILDSLANTEDSFD) $(FONTSTOOLSLIBS)
 	$(MAKETARGETDIR)
 	$(PY) $(FFBUILDSLANTEDSFD) $< $@
 
+# generate aux bold & bold-slanted .sfd files (Type B)
+
+BOLD_STROKE        ?= 200
+BOLDFONTSFD        := $(FONTSAUXDIR)/$(FONT)-Bold.sfd
+BOLDSLANTEDFONTSFD := $(FONTSAUXDIR)/$(FONT)-BoldSlanted.sfd
+FFBUILDBOLDSFD     := $(FONTSTOOLSDIR)/build-bold-sfd.py
+
+$(BOLDFONTSFD): $(REGULARFONTSFD) $(FFBUILDBOLDSFD) $(FONTSTOOLSLIBS)
+	$(info Build stroked bold font .sfd file "$@" (stroke=$(BOLD_STROKE))...)
+	$(MAKETARGETDIR)
+	$(PY) $(FFBUILDBOLDSFD) $< $@ $(BOLD_STROKE)
+
+$(BOLDSLANTEDFONTSFD): $(SLANTEDFONTSFD) $(FFBUILDBOLDSFD) $(FONTSTOOLSLIBS)
+	$(info Build stroked bold slanted font .sfd file "$@" (stroke=$(BOLD_STROKE))...)
+	$(MAKETARGETDIR)
+	$(PY) $(FFBUILDBOLDSFD) $< $@ $(BOLD_STROKE)
+
 # stroke font -> outline font
 
 FFEXPANDSTROKE	:= $(FONTSTOOLSDIR)/expand-stroke-sfd.py
@@ -98,7 +117,11 @@ $(FONTSAUXDIR)/%-autokern.sfd: $(FONTSAUXDIR)/%-outline.sfd $(FFAUTOKERN) $(FONT
 # all FontForge aux projects
 
 LASTSFDLABEL    := autokern
+ifeq ($(FONT),GOST2.304-81TypeB)
+FONTVARIANTS		:= Regular Slanted Bold BoldSlanted
+else
 FONTVARIANTS		:= Regular Slanted
+endif
 FONTALLSFD			:= $(foreach VARIANT, $(FONTVARIANTS), $(FONTSAUXDIR)/$(FONT)-$(VARIANT)-$(LASTSFDLABEL).sfd)
 
 # $(call generateTargetFromSources, type, target, sources)
@@ -217,7 +240,7 @@ typea:
 	$(MAKE) FONT=GOST2.304-81TypeA ttf
 
 typeb:
-	$(MAKE) FONT=GOST2.304-81TypeB ttf
+	$(MAKE) FONT=GOST2.304-81TypeB AUTOHINT=none SIGNTARGET= ttf ttc
 
 .PHONY: typea typeb
 
