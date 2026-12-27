@@ -23,7 +23,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 0
 CreationTime: 1422632559
-ModificationTime: 1796990562
+ModificationTime: 1798345989
 PfmFamily: 33
 TTFWeight: 400
 TTFWidth: 5
@@ -316,13 +316,13 @@ Grid
  1500 1950 l 1024
 EndSplineSet
 TeXData: 2 0 0 285975 142988 95325 476625 667276 95325 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 238313
-BeginChars: 1114118 437
+BeginChars: 1114118 444
 
 StartChar: .notdef
 Encoding: 1114112 -1 0
-AltUni2: 000001.ffffffff.0 000002.ffffffff.0 000003.ffffffff.0 000004.ffffffff.0 000005.ffffffff.0 000006.ffffffff.0 000007.ffffffff.0 00000a.ffffffff.0 00000b.ffffffff.0 00000c.ffffffff.0 00000e.ffffffff.0 00000f.ffffffff.0 000010.ffffffff.0 000011.ffffffff.0 000012.ffffffff.0 000013.ffffffff.0 000014.ffffffff.0 000015.ffffffff.0 000016.ffffffff.0 000017.ffffffff.0 000018.ffffffff.0 000019.ffffffff.0 00001a.ffffffff.0 00001b.ffffffff.0 00001c.ffffffff.0 00001e.ffffffff.0 00001f.ffffffff.0 00007f.ffffffff.0
+AltUni2: 00007f.ffffffff.0 00001f.ffffffff.0 00001e.ffffffff.0 00001c.ffffffff.0 00001b.ffffffff.0 00001a.ffffffff.0 000019.ffffffff.0 000018.ffffffff.0 000017.ffffffff.0 000016.ffffffff.0 000015.ffffffff.0 000014.ffffffff.0 000013.ffffffff.0 000012.ffffffff.0 000011.ffffffff.0 000010.ffffffff.0 00000f.ffffffff.0 00000e.ffffffff.0 00000c.ffffffff.0 00000b.ffffffff.0 00000a.ffffffff.0 000007.ffffffff.0 000006.ffffffff.0 000005.ffffffff.0 000004.ffffffff.0 000003.ffffffff.0 000002.ffffffff.0 000001.ffffffff.0
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -337,14 +337,14 @@ EndChar
 StartChar: space
 Encoding: 32 32 1
 Width: 840
-Flags: MW
+Flags: HMW
 LayerCount: 2
 EndChar
 
 StartChar: exclam
 Encoding: 33 33 2
 Width: 420
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -358,7 +358,7 @@ EndChar
 StartChar: quotedbl
 Encoding: 34 34 3
 Width: 770
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -372,7 +372,7 @@ EndChar
 StartChar: numbersign
 Encoding: 35 35 4
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -390,7 +390,7 @@ EndChar
 StartChar: dollar
 Encoding: 36 36 5
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -410,7 +410,7 @@ EndChar
 StartChar: percent
 Encoding: 37 37 6
 Width: 1400
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -432,7 +432,7 @@ EndChar
 StartChar: ampersand
 Encoding: 38 38 7
 Width: 1540
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -453,7 +453,7 @@ EndChar
 StartChar: quotesingle
 Encoding: 39 39 8
 Width: 490
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -465,7 +465,7 @@ EndChar
 StartChar: parenleft
 Encoding: 40 40 9
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -477,7 +477,7 @@ EndChar
 StartChar: parenright
 Encoding: 41 41 10
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -489,7 +489,7 @@ EndChar
 StartChar: asterisk
 Encoding: 42 42 11
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -505,7 +505,7 @@ EndChar
 StartChar: plus
 Encoding: 43 43 12
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -519,7 +519,7 @@ EndChar
 StartChar: comma
 Encoding: 44 44 13
 Width: 490
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -531,7 +531,7 @@ EndChar
 StartChar: hyphen
 Encoding: 45 45 14
 Width: 840
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -543,7 +543,7 @@ EndChar
 StartChar: period
 Encoding: 46 46 15
 Width: 420
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -555,7 +555,7 @@ EndChar
 StartChar: slash
 Encoding: 47 47 16
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -567,7 +567,7 @@ EndChar
 StartChar: zero
 Encoding: 48 48 17
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -586,7 +586,7 @@ EndChar
 StartChar: one
 Encoding: 49 49 18
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -599,7 +599,7 @@ EndChar
 StartChar: two
 Encoding: 50 50 19
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -617,7 +617,7 @@ EndChar
 StartChar: three
 Encoding: 51 51 20
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -638,7 +638,7 @@ EndChar
 StartChar: four
 Encoding: 52 52 21
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -653,7 +653,7 @@ EndChar
 StartChar: five
 Encoding: 53 53 22
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -671,7 +671,7 @@ EndChar
 StartChar: six
 Encoding: 54 54 23
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -692,7 +692,7 @@ EndChar
 StartChar: seven
 Encoding: 55 55 24
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -706,7 +706,7 @@ EndChar
 StartChar: eight
 Encoding: 56 56 25
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -734,7 +734,7 @@ EndChar
 StartChar: nine
 Encoding: 57 57 26
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -755,7 +755,7 @@ EndChar
 StartChar: colon
 Encoding: 58 58 27
 Width: 420
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -769,7 +769,7 @@ EndChar
 StartChar: semicolon
 Encoding: 59 59 28
 Width: 490
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -783,7 +783,7 @@ EndChar
 StartChar: less
 Encoding: 60 60 29
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -796,7 +796,7 @@ EndChar
 StartChar: equal
 Encoding: 61 61 30
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -810,7 +810,7 @@ EndChar
 StartChar: greater
 Encoding: 62 62 31
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -823,7 +823,7 @@ EndChar
 StartChar: question
 Encoding: 63 63 32
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -843,7 +843,7 @@ EndChar
 StartChar: at
 Encoding: 64 64 33
 Width: 2240
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -874,7 +874,7 @@ EndChar
 StartChar: A
 Encoding: 65 65 34
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -889,7 +889,7 @@ EndChar
 StartChar: B
 Encoding: 66 66 35
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -913,7 +913,7 @@ EndChar
 StartChar: C
 Encoding: 67 67 36
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -929,7 +929,7 @@ EndChar
 StartChar: D
 Encoding: 68 68 37
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -947,7 +947,7 @@ EndChar
 StartChar: E
 Encoding: 69 69 38
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -963,7 +963,7 @@ EndChar
 StartChar: F
 Encoding: 70 70 39
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -978,7 +978,7 @@ EndChar
 StartChar: G
 Encoding: 71 71 40
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -997,7 +997,7 @@ EndChar
 StartChar: H
 Encoding: 72 72 41
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1013,7 +1013,7 @@ EndChar
 StartChar: I
 Encoding: 73 73 42
 Width: 420
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1025,7 +1025,7 @@ EndChar
 StartChar: J
 Encoding: 74 74 43
 Width: 840
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1039,7 +1039,7 @@ EndChar
 StartChar: K
 Encoding: 75 75 44
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1055,7 +1055,7 @@ EndChar
 StartChar: L
 Encoding: 76 76 45
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1068,7 +1068,7 @@ EndChar
 StartChar: M
 Encoding: 77 77 46
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1083,7 +1083,7 @@ EndChar
 StartChar: N
 Encoding: 78 78 47
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1097,7 +1097,7 @@ EndChar
 StartChar: O
 Encoding: 79 79 48
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1116,7 +1116,7 @@ EndChar
 StartChar: P
 Encoding: 80 80 49
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1134,7 +1134,7 @@ EndChar
 StartChar: Q
 Encoding: 81 81 50
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1155,7 +1155,7 @@ EndChar
 StartChar: R
 Encoding: 82 82 51
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1175,7 +1175,7 @@ EndChar
 StartChar: S
 Encoding: 83 83 52
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1195,7 +1195,7 @@ EndChar
 StartChar: T
 Encoding: 84 84 53
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1209,7 +1209,7 @@ EndChar
 StartChar: U
 Encoding: 85 85 54
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1225,7 +1225,7 @@ EndChar
 StartChar: V
 Encoding: 86 86 55
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1238,7 +1238,7 @@ EndChar
 StartChar: W
 Encoding: 87 87 56
 Width: 1400
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1253,7 +1253,7 @@ EndChar
 StartChar: X
 Encoding: 88 88 57
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1267,7 +1267,7 @@ EndChar
 StartChar: Y
 Encoding: 89 89 58
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1282,7 +1282,7 @@ EndChar
 StartChar: Z
 Encoding: 90 90 59
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1296,7 +1296,7 @@ EndChar
 StartChar: bracketleft
 Encoding: 91 91 60
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1310,7 +1310,7 @@ EndChar
 StartChar: backslash
 Encoding: 92 92 61
 Width: 1540
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1322,7 +1322,7 @@ EndChar
 StartChar: bracketright
 Encoding: 93 93 62
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1336,7 +1336,7 @@ EndChar
 StartChar: underscore
 Encoding: 95 95 63
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1348,7 +1348,7 @@ EndChar
 StartChar: a
 Encoding: 97 97 64
 Width: 1050
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1369,7 +1369,7 @@ EndChar
 StartChar: b
 Encoding: 98 98 65
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1387,7 +1387,7 @@ EndChar
 StartChar: c
 Encoding: 99 99 66
 Width: 840
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1403,7 +1403,7 @@ EndChar
 StartChar: d
 Encoding: 100 100 67
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1421,7 +1421,7 @@ EndChar
 StartChar: e
 Encoding: 101 101 68
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1440,7 +1440,7 @@ EndChar
 StartChar: f
 Encoding: 102 102 69
 Width: 840
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1456,7 +1456,7 @@ EndChar
 StartChar: g
 Encoding: 103 103 70
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1476,7 +1476,7 @@ EndChar
 StartChar: h
 Encoding: 104 104 71
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1492,7 +1492,7 @@ EndChar
 StartChar: i
 Encoding: 105 105 72
 Width: 420
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1506,7 +1506,7 @@ EndChar
 StartChar: j
 Encoding: 106 106 73
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1522,7 +1522,7 @@ EndChar
 StartChar: k
 Encoding: 107 107 74
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1538,7 +1538,7 @@ EndChar
 StartChar: l
 Encoding: 108 108 75
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1552,7 +1552,7 @@ EndChar
 StartChar: m
 Encoding: 109 109 76
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1569,7 +1569,7 @@ EndChar
 StartChar: n
 Encoding: 110 110 77
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1584,7 +1584,7 @@ EndChar
 StartChar: o
 Encoding: 111 111 78
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1603,7 +1603,7 @@ EndChar
 StartChar: p
 Encoding: 112 112 79
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1621,7 +1621,7 @@ EndChar
 StartChar: q
 Encoding: 113 113 80
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1639,7 +1639,7 @@ EndChar
 StartChar: r
 Encoding: 114 114 81
 Width: 840
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1653,7 +1653,7 @@ EndChar
 StartChar: s
 Encoding: 115 115 82
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1673,7 +1673,7 @@ EndChar
 StartChar: t
 Encoding: 116 116 83
 Width: 840
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1689,7 +1689,7 @@ EndChar
 StartChar: u
 Encoding: 117 117 84
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1705,7 +1705,7 @@ EndChar
 StartChar: v
 Encoding: 118 118 85
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1718,7 +1718,7 @@ EndChar
 StartChar: w
 Encoding: 119 119 86
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1733,7 +1733,7 @@ EndChar
 StartChar: x
 Encoding: 120 120 87
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1747,7 +1747,7 @@ EndChar
 StartChar: y
 Encoding: 121 121 88
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1765,7 +1765,7 @@ EndChar
 StartChar: z
 Encoding: 122 122 89
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1779,7 +1779,7 @@ EndChar
 StartChar: braceleft
 Encoding: 123 123 90
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1797,7 +1797,7 @@ EndChar
 StartChar: bar
 Encoding: 124 124 91
 Width: 420
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1809,7 +1809,7 @@ EndChar
 StartChar: braceright
 Encoding: 125 125 92
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1827,7 +1827,7 @@ EndChar
 StartChar: asciitilde
 Encoding: 126 126 93
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1842,7 +1842,7 @@ EndChar
 StartChar: section
 Encoding: 167 167 94
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1866,7 +1866,7 @@ EndChar
 StartChar: guillemotleft
 Encoding: 171 171 95
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1882,7 +1882,7 @@ EndChar
 StartChar: logicalnot
 Encoding: 172 172 96
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1895,7 +1895,7 @@ EndChar
 StartChar: degree
 Encoding: 176 176 97
 Width: 770
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1910,7 +1910,7 @@ EndChar
 StartChar: plusminus
 Encoding: 177 177 98
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1926,7 +1926,7 @@ EndChar
 StartChar: mu
 Encoding: 181 181 99
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1945,14 +1945,14 @@ StartChar: uni00A0
 Encoding: 160 160 100
 Width: 840
 UnlinkRmOvrlpSave: 1
-Flags: MW
+Flags: HMW
 LayerCount: 2
 EndChar
 
 StartChar: periodcentered
 Encoding: 183 183 101
 Width: 420
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1963,7 +1963,7 @@ EndChar
 StartChar: guillemotright
 Encoding: 187 187 102
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1979,7 +1979,7 @@ EndChar
 StartChar: multiply
 Encoding: 215 215 103
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -1993,7 +1993,7 @@ EndChar
 StartChar: Alpha
 Encoding: 913 913 104
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2008,7 +2008,7 @@ EndChar
 StartChar: Beta
 Encoding: 914 914 105
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2032,7 +2032,7 @@ EndChar
 StartChar: Gamma
 Encoding: 915 915 106
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2045,7 +2045,7 @@ EndChar
 StartChar: uni0394
 Encoding: 916 916 107
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2059,7 +2059,7 @@ EndChar
 StartChar: Epsilon
 Encoding: 917 917 108
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2075,7 +2075,7 @@ EndChar
 StartChar: Zeta
 Encoding: 918 918 109
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2089,7 +2089,7 @@ EndChar
 StartChar: Eta
 Encoding: 919 919 110
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2105,7 +2105,7 @@ EndChar
 StartChar: Theta
 Encoding: 920 920 111
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2126,7 +2126,7 @@ EndChar
 StartChar: Iota
 Encoding: 921 921 112
 Width: 420
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2138,7 +2138,7 @@ EndChar
 StartChar: Kappa
 Encoding: 922 922 113
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2154,7 +2154,7 @@ EndChar
 StartChar: Lambda
 Encoding: 923 923 114
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2167,7 +2167,7 @@ EndChar
 StartChar: Mu
 Encoding: 924 924 115
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2182,7 +2182,7 @@ EndChar
 StartChar: Nu
 Encoding: 925 925 116
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2196,7 +2196,7 @@ EndChar
 StartChar: Xi
 Encoding: 926 926 117
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2212,7 +2212,7 @@ EndChar
 StartChar: Omicron
 Encoding: 927 927 118
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2231,7 +2231,7 @@ EndChar
 StartChar: Pi
 Encoding: 928 928 119
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2245,7 +2245,7 @@ EndChar
 StartChar: Rho
 Encoding: 929 929 120
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2263,7 +2263,7 @@ EndChar
 StartChar: Sigma
 Encoding: 931 931 121
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2278,7 +2278,7 @@ EndChar
 StartChar: Tau
 Encoding: 932 932 122
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2292,7 +2292,7 @@ EndChar
 StartChar: Upsilon
 Encoding: 933 933 123
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2307,7 +2307,7 @@ EndChar
 StartChar: Phi
 Encoding: 934 934 124
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2328,7 +2328,7 @@ EndChar
 StartChar: Chi
 Encoding: 935 935 125
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2342,7 +2342,7 @@ EndChar
 StartChar: Psi
 Encoding: 936 936 126
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2360,7 +2360,7 @@ EndChar
 StartChar: uni03A9
 Encoding: 937 937 127
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2380,7 +2380,7 @@ EndChar
 StartChar: alpha
 Encoding: 945 945 128
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2400,7 +2400,7 @@ EndChar
 StartChar: beta
 Encoding: 946 946 129
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2424,7 +2424,7 @@ EndChar
 StartChar: gamma
 Encoding: 947 947 130
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2438,7 +2438,7 @@ EndChar
 StartChar: delta
 Encoding: 948 948 131
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2460,7 +2460,7 @@ EndChar
 StartChar: epsilon
 Encoding: 949 949 132
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2482,7 +2482,7 @@ EndChar
 StartChar: zeta
 Encoding: 950 950 133
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2501,7 +2501,7 @@ EndChar
 StartChar: eta
 Encoding: 951 951 134
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2516,7 +2516,7 @@ EndChar
 StartChar: theta
 Encoding: 952 952 135
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2537,7 +2537,7 @@ EndChar
 StartChar: iota
 Encoding: 953 953 136
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2551,7 +2551,7 @@ EndChar
 StartChar: kappa
 Encoding: 954 954 137
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2567,7 +2567,7 @@ EndChar
 StartChar: lambda
 Encoding: 955 955 138
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2582,7 +2582,7 @@ EndChar
 StartChar: uni03BC
 Encoding: 956 956 139
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2600,7 +2600,7 @@ EndChar
 StartChar: nu
 Encoding: 957 957 140
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2613,7 +2613,7 @@ EndChar
 StartChar: xi
 Encoding: 958 958 141
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2640,7 +2640,7 @@ EndChar
 StartChar: omicron
 Encoding: 959 959 142
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2659,7 +2659,7 @@ EndChar
 StartChar: pi
 Encoding: 960 960 143
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2676,7 +2676,7 @@ StartChar: rho
 Encoding: 961 961 144
 Width: 980
 UnlinkRmOvrlpSave: 1
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2694,7 +2694,7 @@ EndChar
 StartChar: sigma1
 Encoding: 962 962 145
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2713,7 +2713,7 @@ EndChar
 StartChar: sigma
 Encoding: 963 963 146
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2734,7 +2734,7 @@ EndChar
 StartChar: tau
 Encoding: 964 964 147
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2748,7 +2748,7 @@ EndChar
 StartChar: upsilon
 Encoding: 965 965 148
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2764,7 +2764,7 @@ EndChar
 StartChar: phi
 Encoding: 966 966 149
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2785,7 +2785,7 @@ EndChar
 StartChar: chi
 Encoding: 967 967 150
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2799,7 +2799,7 @@ EndChar
 StartChar: psi
 Encoding: 968 968 151
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2817,7 +2817,7 @@ EndChar
 StartChar: omega
 Encoding: 969 969 152
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2836,7 +2836,7 @@ EndChar
 StartChar: CYRYO
 Encoding: 1025 1025 153
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2856,7 +2856,7 @@ EndChar
 StartChar: CYRA
 Encoding: 1040 1040 154
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2871,7 +2871,7 @@ EndChar
 StartChar: CYRB
 Encoding: 1041 1041 155
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2890,7 +2890,7 @@ EndChar
 StartChar: CYRV
 Encoding: 1042 1042 156
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2914,7 +2914,7 @@ EndChar
 StartChar: CYRG
 Encoding: 1043 1043 157
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2927,7 +2927,7 @@ EndChar
 StartChar: CYRD
 Encoding: 1044 1044 158
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2945,7 +2945,7 @@ EndChar
 StartChar: CYRE
 Encoding: 1045 1045 159
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2961,7 +2961,7 @@ EndChar
 StartChar: CYRZH
 Encoding: 1046 1046 160
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -2981,7 +2981,7 @@ EndChar
 StartChar: CYRZ
 Encoding: 1047 1047 161
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3004,7 +3004,7 @@ EndChar
 StartChar: CYRI
 Encoding: 1048 1048 162
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3018,7 +3018,7 @@ EndChar
 StartChar: CYRISHRT
 Encoding: 1049 1049 163
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3034,7 +3034,7 @@ EndChar
 StartChar: CYRK
 Encoding: 1050 1050 164
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3050,7 +3050,7 @@ EndChar
 StartChar: CYRL
 Encoding: 1051 1051 165
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3064,7 +3064,7 @@ EndChar
 StartChar: CYRM
 Encoding: 1052 1052 166
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3079,7 +3079,7 @@ EndChar
 StartChar: CYRN
 Encoding: 1053 1053 167
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3095,7 +3095,7 @@ EndChar
 StartChar: CYRO
 Encoding: 1054 1054 168
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3114,7 +3114,7 @@ EndChar
 StartChar: CYRP
 Encoding: 1055 1055 169
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3128,7 +3128,7 @@ EndChar
 StartChar: CYRR
 Encoding: 1056 1056 170
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3146,7 +3146,7 @@ EndChar
 StartChar: CYRS
 Encoding: 1057 1057 171
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3162,7 +3162,7 @@ EndChar
 StartChar: CYRT
 Encoding: 1058 1058 172
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3176,7 +3176,7 @@ EndChar
 StartChar: CYRU
 Encoding: 1059 1059 173
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3194,7 +3194,7 @@ EndChar
 StartChar: CYRF
 Encoding: 1060 1060 174
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3215,7 +3215,7 @@ EndChar
 StartChar: CYRH
 Encoding: 1061 1061 175
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3229,7 +3229,7 @@ EndChar
 StartChar: CYRC
 Encoding: 1062 1062 176
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3245,7 +3245,7 @@ EndChar
 StartChar: CYRCH
 Encoding: 1063 1063 177
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3261,7 +3261,7 @@ EndChar
 StartChar: CYRSH
 Encoding: 1064 1064 178
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3277,7 +3277,7 @@ EndChar
 StartChar: CYRSHCH
 Encoding: 1065 1065 179
 Width: 1400
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3295,7 +3295,7 @@ EndChar
 StartChar: CYRHRDSN
 Encoding: 1066 1066 180
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3314,7 +3314,7 @@ EndChar
 StartChar: CYRERY
 Encoding: 1067 1067 181
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3334,7 +3334,7 @@ EndChar
 StartChar: CYRSFTSN
 Encoding: 1068 1068 182
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3352,7 +3352,7 @@ EndChar
 StartChar: CYREREV
 Encoding: 1069 1069 183
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3370,7 +3370,7 @@ EndChar
 StartChar: CYRYU
 Encoding: 1070 1070 184
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3393,7 +3393,7 @@ EndChar
 StartChar: CYRYA
 Encoding: 1071 1071 185
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3413,7 +3413,7 @@ EndChar
 StartChar: cyra
 Encoding: 1072 1072 186
 Width: 1050
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3434,7 +3434,7 @@ EndChar
 StartChar: cyrb
 Encoding: 1073 1073 187
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3456,7 +3456,7 @@ EndChar
 StartChar: cyrv
 Encoding: 1074 1074 188
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3481,7 +3481,7 @@ EndChar
 StartChar: cyrg
 Encoding: 1075 1075 189
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3499,7 +3499,7 @@ EndChar
 StartChar: cyrd
 Encoding: 1076 1076 190
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3522,7 +3522,7 @@ EndChar
 StartChar: cyre
 Encoding: 1077 1077 191
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3541,7 +3541,7 @@ EndChar
 StartChar: cyrzh
 Encoding: 1078 1078 192
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3561,7 +3561,7 @@ EndChar
 StartChar: cyrz
 Encoding: 1079 1079 193
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3581,7 +3581,7 @@ EndChar
 StartChar: cyri
 Encoding: 1080 1080 194
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3597,7 +3597,7 @@ EndChar
 StartChar: cyrishrt
 Encoding: 1081 1081 195
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3615,7 +3615,7 @@ EndChar
 StartChar: cyrk
 Encoding: 1082 1082 196
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3631,7 +3631,7 @@ EndChar
 StartChar: cyrl
 Encoding: 1083 1083 197
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3645,7 +3645,7 @@ EndChar
 StartChar: cyrm
 Encoding: 1084 1084 198
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3660,7 +3660,7 @@ EndChar
 StartChar: cyrn
 Encoding: 1085 1085 199
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3676,7 +3676,7 @@ EndChar
 StartChar: cyro
 Encoding: 1086 1086 200
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3695,7 +3695,7 @@ EndChar
 StartChar: cyrp
 Encoding: 1087 1087 201
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3710,7 +3710,7 @@ EndChar
 StartChar: cyrr
 Encoding: 1088 1088 202
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3728,7 +3728,7 @@ EndChar
 StartChar: cyrs
 Encoding: 1089 1089 203
 Width: 840
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3744,7 +3744,7 @@ EndChar
 StartChar: cyrt
 Encoding: 1090 1090 204
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3761,7 +3761,7 @@ EndChar
 StartChar: cyru
 Encoding: 1091 1091 205
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3779,7 +3779,7 @@ EndChar
 StartChar: cyrf
 Encoding: 1092 1092 206
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3800,7 +3800,7 @@ EndChar
 StartChar: cyrh
 Encoding: 1093 1093 207
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3814,7 +3814,7 @@ EndChar
 StartChar: cyrc
 Encoding: 1094 1094 208
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3831,7 +3831,7 @@ EndChar
 StartChar: cyrch
 Encoding: 1095 1095 209
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3847,7 +3847,7 @@ EndChar
 StartChar: cyrsh
 Encoding: 1096 1096 210
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3866,7 +3866,7 @@ StartChar: cyrshch
 Encoding: 1097 1097 211
 Width: 1400
 UnlinkRmOvrlpSave: 1
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3886,7 +3886,7 @@ StartChar: cyrhrdsn
 Encoding: 1098 1098 212
 Width: 1120
 UnlinkRmOvrlpSave: 1
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3905,7 +3905,7 @@ EndChar
 StartChar: cyrery
 Encoding: 1099 1099 213
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3925,7 +3925,7 @@ EndChar
 StartChar: cyrsftsn
 Encoding: 1100 1100 214
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3943,7 +3943,7 @@ EndChar
 StartChar: cyrerev
 Encoding: 1101 1101 215
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3961,7 +3961,7 @@ EndChar
 StartChar: cyryu
 Encoding: 1102 1102 216
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -3984,7 +3984,7 @@ EndChar
 StartChar: cyrya
 Encoding: 1103 1103 217
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4004,7 +4004,7 @@ EndChar
 StartChar: cyryo
 Encoding: 1105 1105 218
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4027,7 +4027,7 @@ EndChar
 StartChar: uni2010
 Encoding: 8208 8208 219
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4039,7 +4039,7 @@ EndChar
 StartChar: uni2011
 Encoding: 8209 8209 220
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4051,7 +4051,7 @@ EndChar
 StartChar: endash
 Encoding: 8211 8211 221
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4063,7 +4063,7 @@ EndChar
 StartChar: emdash
 Encoding: 8212 8212 222
 Width: 1540
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4075,7 +4075,7 @@ EndChar
 StartChar: uni2016
 Encoding: 8214 8214 223
 Width: 840
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4089,7 +4089,7 @@ EndChar
 StartChar: quoteleft
 Encoding: 8216 8216 224
 Width: 490
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4101,7 +4101,7 @@ EndChar
 StartChar: quoteright
 Encoding: 8217 8217 225
 Width: 490
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4113,7 +4113,7 @@ EndChar
 StartChar: quotesinglbase
 Encoding: 8218 8218 226
 Width: 490
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4125,7 +4125,7 @@ EndChar
 StartChar: quotereversed
 Encoding: 8219 8219 227
 Width: 490
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4137,7 +4137,7 @@ EndChar
 StartChar: quotedblleft
 Encoding: 8220 8220 228
 Width: 770
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4151,7 +4151,7 @@ EndChar
 StartChar: quotedblright
 Encoding: 8221 8221 229
 Width: 770
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4165,7 +4165,7 @@ EndChar
 StartChar: quotedblbase
 Encoding: 8222 8222 230
 Width: 770
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4179,7 +4179,7 @@ EndChar
 StartChar: uni201F
 Encoding: 8223 8223 231
 Width: 770
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4193,7 +4193,7 @@ EndChar
 StartChar: bullet
 Encoding: 8226 8226 232
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4208,7 +4208,7 @@ EndChar
 StartChar: onedotenleader
 Encoding: 8228 8228 233
 Width: 420
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4219,7 +4219,7 @@ EndChar
 StartChar: twodotenleader
 Encoding: 8229 8229 234
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4231,7 +4231,7 @@ EndChar
 StartChar: ellipsis
 Encoding: 8230 8230 235
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4244,7 +4244,7 @@ EndChar
 StartChar: perthousand
 Encoding: 8240 8240 236
 Width: 1820
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4271,7 +4271,7 @@ EndChar
 StartChar: uni2031
 Encoding: 8241 8241 237
 Width: 4340
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4280,30 +4280,30 @@ SplineSet
  3430 444.123076923 3588.2 554.615384615 3780 554.615384615 c 4
  3971.8 554.615384615 4130 444.123076923 4130 311.338461538 c 4
  4130 178.553846154 3971.8 70 3780 70 c 4
-2800 70 m 4
- 2608.2 70 2450 178.553846154 2450 311.338461538 c 4
- 2450 444.123076923 2608.2 554.615384615 2800 554.615384615 c 4
- 2991.8 554.615384615 3150 444.123076923 3150 311.338461538 c 4
- 3150 178.553846154 2991.8 70 2800 70 c 4
-1820 70 m 4
- 1628.2 70 1470 178.553846154 1470 311.338461538 c 4
- 1470 444.123076923 1628.2 554.615384615 1820 554.615384615 c 4
- 2011.8 554.615384615 2170 444.123076923 2170 311.338461538 c 4
- 2170 178.553846154 2011.8 70 1820 70 c 4
+1750 1330 m 1
+ 630 70 l 1029
 560 845.384615385 m 4
  368.2 845.384615385 210 953.938461538 210 1086.72307692 c 4
  210 1219.50769231 368.2 1330 560 1330 c 4
  751.8 1330 910 1219.50769231 910 1086.72307692 c 4
  910 953.938461538 751.8 845.384615385 560 845.384615385 c 4
-1750 1330 m 1
- 630 70 l 1029
+1820 70 m 4
+ 1628.2 70 1470 178.553846154 1470 311.338461538 c 4
+ 1470 444.123076923 1628.2 554.615384615 1820 554.615384615 c 4
+ 2011.8 554.615384615 2170 444.123076923 2170 311.338461538 c 4
+ 2170 178.553846154 2011.8 70 1820 70 c 4
+2800 70 m 4
+ 2608.2 70 2450 178.553846154 2450 311.338461538 c 4
+ 2450 444.123076923 2608.2 554.615384615 2800 554.615384615 c 4
+ 2991.8 554.615384615 3150 444.123076923 3150 311.338461538 c 4
+ 3150 178.553846154 2991.8 70 2800 70 c 4
 EndSplineSet
 EndChar
 
 StartChar: minute
 Encoding: 8242 8242 238
 Width: 490
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4315,7 +4315,7 @@ EndChar
 StartChar: second
 Encoding: 8243 8243 239
 Width: 770
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4329,7 +4329,7 @@ EndChar
 StartChar: uni2034
 Encoding: 8244 8244 240
 Width: 1050
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4345,7 +4345,7 @@ EndChar
 StartChar: guilsinglleft
 Encoding: 8249 8249 241
 Width: 770
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4358,7 +4358,7 @@ EndChar
 StartChar: guilsinglright
 Encoding: 8250 8250 242
 Width: 770
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4371,23 +4371,23 @@ EndChar
 StartChar: exclamdbl
 Encoding: 8252 8252 243
 Width: 840
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
-210 70 m 1025
 210 1330 m 1
  210 360.769230769 l 1025
-630 70 m 1025
+210 70 m 1025
 630 1330 m 1
  630 360.769230769 l 1025
+630 70 m 1025
 EndSplineSet
 EndChar
 
 StartChar: uni2042
 Encoding: 8258 8258 244
 Width: 1960
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4415,7 +4415,7 @@ EndChar
 StartChar: fraction
 Encoding: 8260 8260 245
 Width: 1570
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4427,71 +4427,71 @@ EndChar
 StartChar: uni2047
 Encoding: 8263 8263 246
 Width: 2100
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
-560 70.9692307692 m 1025
 210 1232.10769231 m 0
  264.6 1297.04615385 380.8 1330 560 1330 c 0
  753.2 1330 910 1220.47692308 910 1087.69230769 c 0
  910 955.876923077 751.8 877.369230769 649.6 810.492307692 c 0
  589.4 769.784615385 560 716.476923077 560 651.538461538 c 2
  560 360.769230769 l 1025
-1540 70.9692307692 m 1025
+560 70.9692307692 m 1025
 1190 1232.10769231 m 0
  1244.6 1297.04615385 1360.8 1330 1540 1330 c 0
  1733.2 1330 1890 1220.47692308 1890 1087.69230769 c 0
  1890 955.876923077 1731.8 877.369230769 1629.6 810.492307692 c 0
  1569.4 769.784615385 1540 716.476923077 1540 651.538461538 c 2
  1540 360.769230769 l 1025
+1540 70.9692307692 m 1025
 EndSplineSet
 EndChar
 
 StartChar: uni2048
 Encoding: 8264 8264 247
 Width: 1400
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
-560 70.9692307692 m 1025
 210 1232.10769231 m 0
  264.6 1297.04615385 380.8 1330 560 1330 c 0
  753.2 1330 910 1220.47692308 910 1087.69230769 c 0
  910 955.876923077 751.8 877.369230769 649.6 810.492307692 c 0
  589.4 769.784615385 560 716.476923077 560 651.538461538 c 2
  560 360.769230769 l 1025
-1190 70 m 1025
+560 70.9692307692 m 1025
 1190 1330 m 1
  1190 360.769230769 l 1025
+1190 70 m 1025
 EndSplineSet
 EndChar
 
 StartChar: uni2049
 Encoding: 8265 8265 248
 Width: 1400
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
-210 70 m 1025
 210 1330 m 1
  210 360.769230769 l 1025
-840 70.9692307692 m 1025
+210 70 m 1025
 490 1232.10769231 m 0
  544.6 1297.04615385 660.8 1330 840 1330 c 0
  1033.2 1330 1190 1220.47692308 1190 1087.69230769 c 0
  1190 955.876923077 1031.8 877.369230769 929.6 810.492307692 c 0
  869.4 769.784615385 840 716.476923077 840 651.538461538 c 2
  840 360.769230769 l 1025
+840 70.9692307692 m 1025
 EndSplineSet
 EndChar
 
 StartChar: Euro
 Encoding: 8364 8364 249
 Width: 1960
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4512,7 +4512,7 @@ EndChar
 StartChar: uni2103
 Encoding: 8451 8451 250
 Width: 1820
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4533,7 +4533,7 @@ EndChar
 StartChar: uni2109
 Encoding: 8457 8457 251
 Width: 1820
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4553,7 +4553,7 @@ EndChar
 StartChar: numero
 Encoding: 8470 8470 252
 Width: 1680
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4574,7 +4574,7 @@ EndChar
 StartChar: trademark
 Encoding: 8482 8482 253
 Width: 1960
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4596,7 +4596,7 @@ EndChar
 StartChar: Omega
 Encoding: 8486 8486 254
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4616,7 +4616,7 @@ EndChar
 StartChar: ROMANI
 Encoding: 8544 8544 255
 Width: 420
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4628,7 +4628,7 @@ EndChar
 StartChar: ROMANII
 Encoding: 8545 8545 256
 Width: 840
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4642,7 +4642,7 @@ EndChar
 StartChar: ROMANIII
 Encoding: 8546 8546 257
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4658,7 +4658,7 @@ EndChar
 StartChar: ROMANIV
 Encoding: 8547 8547 258
 Width: 1680
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4674,7 +4674,7 @@ EndChar
 StartChar: ROMANV
 Encoding: 8548 8548 259
 Width: 1400
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4688,7 +4688,7 @@ EndChar
 StartChar: ROMANVI
 Encoding: 8549 8549 260
 Width: 1680
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4704,7 +4704,7 @@ EndChar
 StartChar: ROMANVII
 Encoding: 8550 8550 261
 Width: 2100
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4722,7 +4722,7 @@ EndChar
 StartChar: ROMANVIII
 Encoding: 8551 8551 262
 Width: 2380
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4742,7 +4742,7 @@ EndChar
 StartChar: ROMANIX
 Encoding: 8552 8552 263
 Width: 1680
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4758,7 +4758,7 @@ EndChar
 StartChar: ROMANX
 Encoding: 8553 8553 264
 Width: 1400
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4772,7 +4772,7 @@ EndChar
 StartChar: ROMANXI
 Encoding: 8554 8554 265
 Width: 1680
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4788,7 +4788,7 @@ EndChar
 StartChar: ROMANXII
 Encoding: 8555 8555 266
 Width: 2100
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4806,7 +4806,7 @@ EndChar
 StartChar: ROMANL
 Encoding: 8556 8556 267
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4819,7 +4819,7 @@ EndChar
 StartChar: ROMANC
 Encoding: 8557 8557 268
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4835,7 +4835,7 @@ EndChar
 StartChar: ROMAND
 Encoding: 8558 8558 269
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4852,7 +4852,7 @@ EndChar
 StartChar: ROMANM
 Encoding: 8559 8559 270
 Width: 1540
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4871,7 +4871,7 @@ StartChar: emptyset
 Encoding: 8709 8709 271
 Width: 1260
 UnlinkRmOvrlpSave: 1
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4888,7 +4888,7 @@ EndChar
 StartChar: Delta
 Encoding: 8710 8710 272
 Width: 1400
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4904,7 +4904,7 @@ EndChar
 StartChar: gradient
 Encoding: 8711 8711 273
 Width: 1400
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4920,7 +4920,7 @@ EndChar
 StartChar: minus
 Encoding: 8722 8722 274
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4932,7 +4932,7 @@ EndChar
 StartChar: uni2213
 Encoding: 8723 8723 275
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4948,7 +4948,7 @@ EndChar
 StartChar: uni2215
 Encoding: 8725 8725 276
 Width: 1540
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4960,7 +4960,7 @@ EndChar
 StartChar: uni2216
 Encoding: 8726 8726 277
 Width: 1540
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4972,7 +4972,7 @@ EndChar
 StartChar: asteriskmath
 Encoding: 8727 8727 278
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -4988,7 +4988,7 @@ EndChar
 StartChar: uni2218
 Encoding: 8728 8728 279
 Width: 840
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5003,7 +5003,7 @@ EndChar
 StartChar: uni2219
 Encoding: 8729 8729 280
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5018,7 +5018,7 @@ EndChar
 StartChar: radical
 Encoding: 8730 8730 281
 Width: 1400
-Flags: MW
+Flags: HMW
 TeX: 100 1800
 LayerCount: 2
 Fore
@@ -5034,7 +5034,7 @@ EndChar
 StartChar: proportional
 Encoding: 8733 8733 282
 Width: 1540
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5055,7 +5055,7 @@ EndChar
 StartChar: infinity
 Encoding: 8734 8734 283
 Width: 1680
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5076,7 +5076,7 @@ EndChar
 StartChar: orthogonal
 Encoding: 8735 8735 284
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5089,7 +5089,7 @@ EndChar
 StartChar: angle
 Encoding: 8736 8736 285
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5102,7 +5102,7 @@ EndChar
 StartChar: uni2221
 Encoding: 8737 8737 286
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5117,7 +5117,7 @@ EndChar
 StartChar: uni2222
 Encoding: 8738 8738 287
 Width: 1330
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5134,7 +5134,7 @@ EndChar
 StartChar: uni2223
 Encoding: 8739 8739 288
 Width: 420
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5146,7 +5146,7 @@ EndChar
 StartChar: uni2225
 Encoding: 8741 8741 289
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5160,7 +5160,7 @@ EndChar
 StartChar: integral
 Encoding: 8747 8747 290
 Width: 1540
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5175,7 +5175,7 @@ StartChar: uni222E
 Encoding: 8750 8750 291
 Width: 1540
 UnlinkRmOvrlpSave: 1
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5194,7 +5194,7 @@ EndChar
 StartChar: uni2236
 Encoding: 8758 8758 292
 Width: 420
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5206,7 +5206,7 @@ EndChar
 StartChar: similar
 Encoding: 8764 8764 293
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5221,7 +5221,7 @@ EndChar
 StartChar: uni223D
 Encoding: 8765 8765 294
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5236,7 +5236,7 @@ EndChar
 StartChar: uni223E
 Encoding: 8766 8766 295
 Width: 1680
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5254,7 +5254,7 @@ EndChar
 StartChar: uni223F
 Encoding: 8767 8767 296
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5269,7 +5269,7 @@ EndChar
 StartChar: uni2242
 Encoding: 8770 8770 297
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5286,7 +5286,7 @@ EndChar
 StartChar: uni2243
 Encoding: 8771 8771 298
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5303,7 +5303,7 @@ EndChar
 StartChar: congruent
 Encoding: 8773 8773 299
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5322,7 +5322,7 @@ EndChar
 StartChar: approxequal
 Encoding: 8776 8776 300
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5342,7 +5342,7 @@ EndChar
 StartChar: uni2250
 Encoding: 8784 8784 301
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5358,71 +5358,71 @@ EndChar
 StartChar: uni2251
 Encoding: 8785 8785 302
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
 630 942.307692308 m 1025
 630 70 m 1025
-210 360.769230769 m 1
- 910 360.769230769 l 1025
 210 651.538461538 m 1
  910 651.538461538 l 1025
+210 360.769230769 m 1
+ 910 360.769230769 l 1025
 EndSplineSet
 EndChar
 
 StartChar: uni2252
 Encoding: 8786 8786 303
 Width: 1190
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
 980 70 m 1025
 280 942.307692308 m 1025
-210 360.769230769 m 1
- 910 360.769230769 l 1025
 210 651.538461538 m 1
  910 651.538461538 l 1025
+210 360.769230769 m 1
+ 910 360.769230769 l 1025
 EndSplineSet
 EndChar
 
 StartChar: uni2253
 Encoding: 8787 8787 304
 Width: 1190
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
 980 942.307692308 m 1025
 280 70 m 1025
-210 360.769230769 m 1
- 910 360.769230769 l 1025
 210 651.538461538 m 1
  910 651.538461538 l 1025
+210 360.769230769 m 1
+ 910 360.769230769 l 1025
 EndSplineSet
 EndChar
 
 StartChar: uni2254
 Encoding: 8788 8788 305
 Width: 1330
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
 210 651.538461538 m 1025
 210 360.769230769 m 1025
-420 360.769230769 m 1
- 1120 360.769230769 l 1025
 420 651.538461538 m 1
  1120 651.538461538 l 1025
+420 360.769230769 m 1
+ 1120 360.769230769 l 1025
 EndSplineSet
 EndChar
 
 StartChar: equivalence
 Encoding: 8801 8801 306
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5438,7 +5438,7 @@ EndChar
 StartChar: lessequal
 Encoding: 8804 8804 307
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5453,7 +5453,7 @@ EndChar
 StartChar: greaterequal
 Encoding: 8805 8805 308
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5468,7 +5468,7 @@ EndChar
 StartChar: uni226A
 Encoding: 8810 8810 309
 Width: 1820
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5484,7 +5484,7 @@ EndChar
 StartChar: uni226B
 Encoding: 8811 8811 310
 Width: 1820
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5500,7 +5500,7 @@ EndChar
 StartChar: perpendicular
 Encoding: 8869 8869 311
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5514,7 +5514,7 @@ EndChar
 StartChar: uni2300
 Encoding: 8960 8960 312
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5531,7 +5531,7 @@ EndChar
 StartChar: revlogicalnot
 Encoding: 8976 8976 313
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5544,7 +5544,7 @@ EndChar
 StartChar: uni2316
 Encoding: 8982 8982 314
 Width: 1540
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5563,7 +5563,7 @@ EndChar
 StartChar: uni232D
 Encoding: 9005 9005 315
 Width: 1680
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5582,7 +5582,7 @@ EndChar
 StartChar: uni232F
 Encoding: 9007 9007 316
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5598,7 +5598,7 @@ EndChar
 StartChar: uni23E4
 Encoding: 9188 9188 317
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5610,7 +5610,7 @@ EndChar
 StartChar: uni23E5
 Encoding: 9189 9189 318
 Width: 1540
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5625,7 +5625,7 @@ EndChar
 StartChar: circle
 Encoding: 9675 9675 319
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5640,7 +5640,7 @@ EndChar
 StartChar: uni25CE
 Encoding: 9678 9678 320
 Width: 1400
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5660,7 +5660,7 @@ EndChar
 StartChar: uni25EF
 Encoding: 9711 9711 321
 Width: 3360
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5680,7 +5680,7 @@ EndChar
 StartChar: uni27C2
 Encoding: 10178 10178 322
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5694,7 +5694,7 @@ EndChar
 StartChar: uni2027
 Encoding: 8231 8231 323
 Width: 420
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5705,7 +5705,7 @@ EndChar
 StartChar: uni2015
 Encoding: 8213 8213 324
 Width: 1540
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5717,7 +5717,7 @@ EndChar
 StartChar: figuredash
 Encoding: 8210 8210 325
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5729,7 +5729,7 @@ EndChar
 StartChar: uni2029
 Encoding: 8233 8233 326
 Width: 1540
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5748,7 +5748,7 @@ EndChar
 StartChar: uni2028
 Encoding: 8232 8232 327
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5764,7 +5764,7 @@ EndChar
 StartChar: universal
 Encoding: 8704 8704 328
 Width: 1400
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5780,7 +5780,7 @@ EndChar
 StartChar: uni2201
 Encoding: 8705 8705 329
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5796,7 +5796,7 @@ EndChar
 StartChar: partialdiff
 Encoding: 8706 8706 330
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5815,7 +5815,7 @@ EndChar
 StartChar: existential
 Encoding: 8707 8707 331
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5832,7 +5832,7 @@ StartChar: uni2204
 Encoding: 8708 8708 332
 Width: 1260
 UnlinkRmOvrlpSave: 1
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5865,7 +5865,7 @@ EndChar
 StartChar: product
 Encoding: 8719 8719 334
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5879,7 +5879,7 @@ EndChar
 StartChar: uni2210
 Encoding: 8720 8720 335
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5893,7 +5893,7 @@ EndChar
 StartChar: summation
 Encoding: 8721 8721 336
 Width: 1260
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5908,7 +5908,7 @@ EndChar
 StartChar: uni222C
 Encoding: 8748 8748 337
 Width: 1960
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5926,7 +5926,7 @@ EndChar
 StartChar: uni222D
 Encoding: 8749 8749 338
 Width: 2380
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -5949,18 +5949,18 @@ StartChar: uni222F
 Encoding: 8751 8751 339
 Width: 1960
 UnlinkRmOvrlpSave: 1
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
-210 -130 m 0
- 341.6 -130 450.8 -62 481.6 20 c 1
- 1057 1475.38461538 l 2
- 1089.2 1554.86153846 1194.2 1620.76923077 1330 1620.76923077 c 1024
 630 -130 m 0
  761.6 -130 870.8 -62 901.6 20 c 1
  1477 1475.38461538 l 2
  1509.2 1554.86153846 1614.2 1620.76923077 1750 1620.76923077 c 1024
+210 -130 m 0
+ 341.6 -130 450.8 -62 481.6 20 c 1
+ 1057 1475.38461538 l 2
+ 1089.2 1554.86153846 1194.2 1620.76923077 1330 1620.76923077 c 1024
 980 409.230769231 m 4
  700 409.230769231 490 555.584615385 490 748.461538462 c 4
  490 938.430769231 707 1087.69230769 980 1087.69230769 c 4
@@ -5973,22 +5973,22 @@ StartChar: uni2230
 Encoding: 8752 8752 340
 Width: 2380
 UnlinkRmOvrlpSave: 1
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
-210 -130 m 0
- 341.6 -130 450.8 -62 481.6 20 c 1
- 1057 1475.38461538 l 2
- 1089.2 1554.86153846 1194.2 1620.76923077 1330 1620.76923077 c 1024
-630 -130 m 0
- 761.6 -130 870.8 -62 901.6 20 c 1
- 1477 1475.38461538 l 2
- 1509.2 1554.86153846 1614.2 1620.76923077 1750 1620.76923077 c 1024
 1050 -130 m 0
  1181.6 -130 1290.8 -62 1321.6 20 c 1
  1897 1475.38461538 l 2
  1929.2 1554.86153846 2034.2 1620.76923077 2170 1620.76923077 c 1024
+630 -130 m 0
+ 761.6 -130 870.8 -62 901.6 20 c 1
+ 1477 1475.38461538 l 2
+ 1509.2 1554.86153846 1614.2 1620.76923077 1750 1620.76923077 c 1024
+210 -130 m 0
+ 341.6 -130 450.8 -62 481.6 20 c 1
+ 1057 1475.38461538 l 2
+ 1089.2 1554.86153846 1194.2 1620.76923077 1330 1620.76923077 c 1024
 350 748.461538462 m 4
  350 938.430769231 567 1087.69230769 840 1087.69230769 c 6
  1540 1087.69230769 l 6
@@ -6002,28 +6002,28 @@ EndChar
 StartChar: uni2237
 Encoding: 8759 8759 341
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
-210 263.846153846 m 1025
 210 748.461538462 m 1025
-490 263.846153846 m 1025
+210 263.846153846 m 1025
 490 748.461538462 m 1025
+490 263.846153846 m 1025
 EndSplineSet
 EndChar
 
 StartChar: uni225D
 Encoding: 8797 8797 342
 Width: 1160
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
-210 360.769230769 m 1
- 911.421800948 360.769230769 l 1025
 210 651.538461538 m 1
  911.421800948 651.538461538 l 1025
+210 360.769230769 m 1
+ 911.421800948 360.769230769 l 1025
 494.075829384 1017.42307692 m 1
  388.862559242 1017.42307692 l 2
  349.582938389 1017.42307692 318.720379147 995.857692308 318.720379147 968.961538462 c 2
@@ -6052,7 +6052,7 @@ EndChar
 StartChar: uni225E
 Encoding: 8798 8798 343
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6069,7 +6069,7 @@ EndChar
 StartChar: uni2263
 Encoding: 8803 8803 344
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6087,7 +6087,7 @@ EndChar
 StartChar: integraltp
 Encoding: 8992 8992 345
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6100,7 +6100,7 @@ EndChar
 StartChar: integralbt
 Encoding: 8993 8993 346
 Width: 700
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6113,7 +6113,7 @@ EndChar
 StartChar: uni239B
 Encoding: 9115 9115 347
 Width: 560
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6125,7 +6125,7 @@ EndChar
 StartChar: uni239C
 Encoding: 9116 9116 348
 Width: 420
-Flags: MW
+Flags: HMW
 TeX: 1400 400
 LayerCount: 2
 Fore
@@ -6138,7 +6138,7 @@ EndChar
 StartChar: uni239D
 Encoding: 9117 9117 349
 Width: 560
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6150,7 +6150,7 @@ EndChar
 StartChar: uni239E
 Encoding: 9118 9118 350
 Width: 560
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6162,7 +6162,7 @@ EndChar
 StartChar: uni239F
 Encoding: 9119 9119 351
 Width: 420
-Flags: MW
+Flags: HMW
 TeX: 1400 400
 LayerCount: 2
 Fore
@@ -6175,7 +6175,7 @@ EndChar
 StartChar: uni23A0
 Encoding: 9120 9120 352
 Width: 560
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6187,7 +6187,7 @@ EndChar
 StartChar: uni23A1
 Encoding: 9121 9121 353
 Width: 560
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6200,7 +6200,7 @@ EndChar
 StartChar: uni23A2
 Encoding: 9122 9122 354
 Width: 420
-Flags: MW
+Flags: HMW
 TeX: 1400 400
 LayerCount: 2
 Fore
@@ -6213,7 +6213,7 @@ EndChar
 StartChar: uni23A3
 Encoding: 9123 9123 355
 Width: 560
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6226,7 +6226,7 @@ EndChar
 StartChar: uni23A4
 Encoding: 9124 9124 356
 Width: 560
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6239,7 +6239,7 @@ EndChar
 StartChar: uni23A5
 Encoding: 9125 9125 357
 Width: 420
-Flags: MW
+Flags: HMW
 TeX: 1400 400
 LayerCount: 2
 Fore
@@ -6252,7 +6252,7 @@ EndChar
 StartChar: uni23A6
 Encoding: 9126 9126 358
 Width: 560
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6265,7 +6265,7 @@ EndChar
 StartChar: uni23A7
 Encoding: 9127 9127 359
 Width: 560
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6278,7 +6278,7 @@ EndChar
 StartChar: uni23A8
 Encoding: 9128 9128 360
 Width: 560
-Flags: MW
+Flags: HMW
 TeX: 1400 400
 LayerCount: 2
 Fore
@@ -6295,7 +6295,7 @@ EndChar
 StartChar: uni23A9
 Encoding: 9129 9129 361
 Width: 560
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6308,7 +6308,7 @@ EndChar
 StartChar: uni23AA
 Encoding: 9130 9130 362
 Width: 420
-Flags: MW
+Flags: HMW
 TeX: 1400 400
 LayerCount: 2
 Fore
@@ -6321,7 +6321,7 @@ EndChar
 StartChar: uni23AB
 Encoding: 9131 9131 363
 Width: 560
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6334,7 +6334,7 @@ EndChar
 StartChar: uni23AC
 Encoding: 9132 9132 364
 Width: 560
-Flags: MW
+Flags: HMW
 TeX: 1400 400
 LayerCount: 2
 Fore
@@ -6351,7 +6351,7 @@ EndChar
 StartChar: uni23AD
 Encoding: 9133 9133 365
 Width: 560
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6364,7 +6364,7 @@ EndChar
 StartChar: uni23AE
 Encoding: 9134 9134 366
 Width: 420
-Flags: MW
+Flags: HMW
 TeX: 1400 400
 LayerCount: 2
 Fore
@@ -6377,7 +6377,7 @@ EndChar
 StartChar: uni2A7D
 Encoding: 10877 10877 367
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6392,7 +6392,7 @@ EndChar
 StartChar: uni2A7E
 Encoding: 10878 10878 368
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6407,7 +6407,7 @@ EndChar
 StartChar: divide
 Encoding: 247 247 369
 Width: 980
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6424,7 +6424,7 @@ StartChar: Oslash
 Encoding: 216 216 370
 Width: 1120
 UnlinkRmOvrlpSave: 1
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6445,7 +6445,7 @@ EndChar
 StartChar: uni20BD
 Encoding: 8381 8381 371
 Width: 1400
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6463,7 +6463,7 @@ EndChar
 StartChar: dotmath
 Encoding: 8901 8901 372
 Width: 420
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6473,15 +6473,15 @@ EndChar
 
 StartChar: uni2332
 Encoding: 9010 9010 373
-Width: 1120
-Flags: W
+Width: 2520
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-210 1050 m 0
- 910 700 l 0
- 210 350 l 0
- 210 1050 l 1024
+210 1330 m 0
+ 2310 700 l 0
+ 210 70 l 0
+ 210 1330 l 1024
 EndSplineSet
 EndChar
 
@@ -6489,7 +6489,7 @@ StartChar: zero.slash
 Encoding: 1114114 -1 374
 Width: 980
 UnlinkRmOvrlpSave: 1
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6510,7 +6510,7 @@ EndChar
 StartChar: three.alt
 Encoding: 1114115 -1 375
 Width: 980
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6529,7 +6529,7 @@ StartChar: uni2000
 Encoding: 8192 8192 376
 Width: 1540
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 EndChar
 
@@ -6537,7 +6537,7 @@ StartChar: uni2001
 Encoding: 8193 8193 377
 Width: 3080
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 EndChar
 
@@ -6545,7 +6545,7 @@ StartChar: uni2002
 Encoding: 8194 8194 378
 Width: 1540
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 EndChar
 
@@ -6553,7 +6553,7 @@ StartChar: uni2003
 Encoding: 8195 8195 379
 Width: 3080
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 EndChar
 
@@ -6561,7 +6561,7 @@ StartChar: uni2004
 Encoding: 8196 8196 380
 Width: 980
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 EndChar
 
@@ -6569,7 +6569,7 @@ StartChar: uni2005
 Encoding: 8197 8197 381
 Width: 700
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 EndChar
 
@@ -6577,7 +6577,7 @@ StartChar: uni2006
 Encoding: 8198 8198 382
 Width: 560
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 EndChar
 
@@ -6585,7 +6585,7 @@ StartChar: uni2007
 Encoding: 8199 8199 383
 Width: 1260
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 EndChar
 
@@ -6593,23 +6593,23 @@ StartChar: uni2008
 Encoding: 8200 8200 384
 Width: 420
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 EndChar
 
 StartChar: uni2009
 Encoding: 8201 8201 385
-Width: 280
+Width: 140
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 EndChar
 
 StartChar: uni200A
 Encoding: 8202 8202 386
-Width: 140
+Width: 70
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 EndChar
 
@@ -6641,7 +6641,7 @@ StartChar: uni205F
 Encoding: 8287 8287 390
 Width: 700
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 EndChar
 
@@ -6655,17 +6655,17 @@ EndChar
 
 StartChar: uni202F
 Encoding: 8239 8239 392
-Width: 280
+Width: 140
 VWidth: 0
 UnlinkRmOvrlpSave: 1
-Flags: W
+Flags: HW
 LayerCount: 2
 EndChar
 
 StartChar: uni26AC
 Encoding: 9900 9900 393
 Width: 1120
-Flags: MW
+Flags: HMW
 LayerCount: 2
 Fore
 SplineSet
@@ -6680,7 +6680,7 @@ EndChar
 StartChar: uni27E8
 Encoding: 10216 10216 394
 Width: 560
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6693,7 +6693,7 @@ EndChar
 StartChar: uni27E9
 Encoding: 10217 10217 395
 Width: 560
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6706,7 +6706,7 @@ EndChar
 StartChar: uni27EA
 Encoding: 10218 10218 396
 Width: 840
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6722,7 +6722,7 @@ EndChar
 StartChar: uni27EB
 Encoding: 10219 10219 397
 Width: 840
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6735,11 +6735,75 @@ SplineSet
 EndSplineSet
 EndChar
 
+StartChar: arrowleft
+Encoding: 8592 8592 398
+Width: 2380
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+140 700 m 0
+ 1120 483 l 0
+ 1120 917 l 0
+ 140 700 l 0
+2180.5 700 m 0
+ 910 700 l 1024
+EndSplineSet
+EndChar
+
+StartChar: arrowup
+Encoding: 8593 8593 399
+Width: 910
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+455 1450 m 0
+ 273 650 l 0
+ 637 650 l 0
+ 455 1450 l 0
+455 9.5 m 0
+ 455 818 l 1024
+EndSplineSet
+EndChar
+
+StartChar: arrowright
+Encoding: 8594 8594 400
+Width: 2380
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+2240 700 m 0
+ 1260 917 l 0
+ 1260 483 l 0
+ 2240 700 l 0
+199.5 700 m 0
+ 1470 700 l 1024
+EndSplineSet
+EndChar
+
+StartChar: arrowdown
+Encoding: 8595 8595 401
+Width: 910
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+455 -50 m 0
+ 637 750 l 0
+ 273 750 l 0
+ 455 -50 l 0
+455 1390.5 m 0
+ 455 582 l 1024
+EndSplineSet
+EndChar
+
 StartChar: uni25A1
-Encoding: 9633 9633 398
+Encoding: 9633 9633 402
 Width: 980
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6752,10 +6816,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni2312
-Encoding: 8978 8978 399
+Encoding: 8978 8978 403
 Width: 1400
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6766,10 +6830,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni2313
-Encoding: 8979 8979 400
+Encoding: 8979 8979 404
 Width: 1400
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6781,10 +6845,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni2AFD
-Encoding: 11005 11005 401
+Encoding: 11005 11005 405
 Width: 1260
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6796,10 +6860,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni2197
-Encoding: 8599 8599 402
+Encoding: 8599 8599 406
 Width: 1120
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6812,10 +6876,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni2330
-Encoding: 9008 9008 403
+Encoding: 9008 9008 407
 Width: 1540
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6835,10 +6899,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni24C2
-Encoding: 9410 9410 404
+Encoding: 9410 9410 408
 Width: 1540
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6856,10 +6920,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni24C1
-Encoding: 9409 9409 405
+Encoding: 9409 9409 409
 Width: 1540
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6875,10 +6939,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni24C5
-Encoding: 9413 9413 406
+Encoding: 9413 9413 410
 Width: 1540
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6899,10 +6963,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni24BB
-Encoding: 9403 9403 407
+Encoding: 9403 9403 411
 Width: 1540
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6920,10 +6984,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni24BA
-Encoding: 9402 9402 408
+Encoding: 9402 9402 412
 Width: 1540
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6941,11 +7005,25 @@ SplineSet
 EndSplineSet
 EndChar
 
+StartChar: uni2333
+Encoding: 9011 9011 413
+Width: 2520
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+210 1330 m 0
+ 2310 70 l 0
+ 210 70 l 1024
+EndSplineSet
+EndChar
+
 StartChar: uni2334
-Encoding: 9012 9012 409
+Encoding: 9012 9012 414
 Width: 1260
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6957,10 +7035,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni2335
-Encoding: 9013 9013 410
+Encoding: 9013 9013 415
 Width: 1260
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6971,10 +7049,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni21A7
-Encoding: 8615 8615 411
+Encoding: 8615 8615 416
 Width: 1120
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -6989,10 +7067,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni21BA
-Encoding: 8634 8634 412
+Encoding: 8634 8634 417
 Width: 1785
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7008,10 +7086,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni21BB
-Encoding: 8635 8635 413
+Encoding: 8635 8635 418
 Width: 1785
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7027,10 +7105,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni27F2
-Encoding: 10226 10226 414
+Encoding: 10226 10226 419
 Width: 1785
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7046,10 +7124,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni27F3
-Encoding: 10227 10227 415
+Encoding: 10227 10227 420
 Width: 1785
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7065,10 +7143,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni22BF
-Encoding: 8895 8895 416
+Encoding: 8895 8895 421
 Width: 1260
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7080,10 +7158,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni25F8
-Encoding: 9720 9720 417
+Encoding: 9720 9720 422
 Width: 1260
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7095,10 +7173,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni25F9
-Encoding: 9721 9721 418
+Encoding: 9721 9721 423
 Width: 1260
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7110,10 +7188,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni25FA
-Encoding: 9722 9722 419
+Encoding: 9722 9722 424
 Width: 1260
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7125,10 +7203,10 @@ EndSplineSet
 EndChar
 
 StartChar: uni25FF
-Encoding: 9727 9727 420
+Encoding: 9727 9727 425
 Width: 1260
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7140,10 +7218,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE001
-Encoding: 57345 57345 421
+Encoding: 57345 57345 426
 Width: 1680
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7161,10 +7239,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE002
-Encoding: 57346 57346 422
+Encoding: 57346 57346 427
 Width: 1785
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7180,10 +7258,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE010
-Encoding: 57360 57360 423
+Encoding: 57360 57360 428
 Width: 1470
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7197,10 +7275,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE011
-Encoding: 57361 57361 424
+Encoding: 57361 57361 429
 Width: 1470
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7214,10 +7292,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE012
-Encoding: 57362 57362 425
+Encoding: 57362 57362 430
 Width: 1540
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7231,10 +7309,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE013
-Encoding: 57363 57363 426
+Encoding: 57363 57363 431
 Width: 1050
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7250,10 +7328,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE014
-Encoding: 57364 57364 427
+Encoding: 57364 57364 432
 Width: 1120
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7266,10 +7344,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE015
-Encoding: 57365 57365 428
+Encoding: 57365 57365 433
 Width: 1190
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7281,10 +7359,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE016
-Encoding: 57366 57366 429
+Encoding: 57366 57366 434
 Width: 1050
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7296,10 +7374,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE017
-Encoding: 57367 57367 430
+Encoding: 57367 57367 435
 Width: 1470
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7311,10 +7389,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE020
-Encoding: 57376 57376 431
+Encoding: 57376 57376 436
 Width: 1540
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7325,10 +7403,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE021
-Encoding: 57377 57377 432
+Encoding: 57377 57377 437
 Width: 1540
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7341,10 +7419,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE022
-Encoding: 57378 57378 433
+Encoding: 57378 57378 438
 Width: 1540
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7360,10 +7438,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE023
-Encoding: 57379 57379 434
+Encoding: 57379 57379 439
 Width: 2170
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7376,10 +7454,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE024
-Encoding: 57380 57380 435
+Encoding: 57380 57380 440
 Width: 2170
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7394,10 +7472,10 @@ EndSplineSet
 EndChar
 
 StartChar: uniE025
-Encoding: 57381 57381 436
+Encoding: 57381 57381 441
 Width: 2170
 VWidth: 0
-Flags: W
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -7411,6 +7489,35 @@ SplineSet
 210 770 m 0
  614.145188433 70 l 0
  1341.60652761 1330 l 1024
+EndSplineSet
+EndChar
+
+StartChar: uniE030
+Encoding: 57392 57392 442
+Width: 2520
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+2310 1330 m 0
+ 210 70 l 0
+ 2310 70 l 1024
+EndSplineSet
+EndChar
+
+StartChar: uniE031
+Encoding: 57393 57393 443
+Width: 2520
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+2310 1330 m 0
+ 210 700 l 0
+ 2310 70 l 0
+ 2310 1330 l 1024
 EndSplineSet
 EndChar
 EndChars

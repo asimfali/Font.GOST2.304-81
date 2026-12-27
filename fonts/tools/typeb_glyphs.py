@@ -1095,14 +1095,19 @@ def symbolGlyphs ( lat_up ) :
 	perp = ( 6, [ _poly( ( 0.5, 0.5 ), ( 5.5, 0.5 ) ), _poly( ( 3.0, 0.5 ), ( 3.0, 7.5 ) ) ] )
 	g[ '\u22A5' ] = perp
 	g[ '\u27C2' ] = perp
-	# Slope / Angle ∠ (U+2220)
+	# Angle ∠ (U+2220)
 	g[ '\u2220' ] = ( 6, [ _poly( ( 5.5, 6.5 ), ( 0.5, 2.5 ), ( 5.5, 2.5 ) ) ] )
 	# Measured angle ∡ (U+2221, Черт. 22 #31)
 	ang_arc = _start( 3.5, 2.5 )
 	_arc( ang_arc, 0.5, 2.5, 3.0, 3.0, 0.0, 39.0 )
 	g[ '\u2221' ] = ( 6, [ _poly( ( 5.5, 6.5 ), ( 0.5, 2.5 ), ( 5.5, 2.5 ) ), ang_arc ] )
-	# Conical taper ⌲ (U+2332, Черт. 22 #33)
-	g[ '\u2332' ] = ( 6, [ _poly( ( 0.5, 7.5 ), ( 5.5, 5.0 ), ( 0.5, 2.5 ), ( 0.5, 7.5 ) ) ] )
+	# ГОСТ 2.307-2011, figs. 53–54: digit height (10d), width 1.6 times the height.
+	# Taper is centred vertically and has a vertical base.
+	g[ '\u2332' ] = ( 16, [ _poly( ( 0.5, 9.5 ), ( 15.5, 5.0 ), ( 0.5, 0.5 ), ( 0.5, 9.5 ) ) ] )
+	g[ '\uE031' ] = ( 16, [ _poly( ( 15.5, 9.5 ), ( 0.5, 5.0 ), ( 15.5, 0.5 ), ( 15.5, 9.5 ) ) ] )
+	# The slope's horizontal stroke sits on the digit baseline.
+	g[ '\u2333' ] = ( 16, [ _poly( ( 0.5, 9.5 ), ( 15.5, 0.5 ), ( 0.5, 0.5 ) ) ] )
+	g[ '\uE030' ] = ( 16, [ _poly( ( 15.5, 9.5 ), ( 0.5, 0.5 ), ( 15.5, 0.5 ) ) ] )
 	# Square □ (U+25A1, Черт. 22 #34) — exact 5d x 5d square (4d x 4d centreline)
 	g[ '\u25A1' ] = ( 5, [ _poly( ( 0.5, 2.5 ), ( 4.5, 2.5 ), ( 4.5, 6.5 ), ( 0.5, 6.5 ), ( 0.5, 2.5 ) ) ] )
 
@@ -1149,6 +1154,44 @@ def symbolGlyphs ( lat_up ) :
 	g[ '\u2AFD' ] = ( 7, [
 		_poly( ( 0.5, 1.0 ), ( 4.0, 9.0 ) ),
 		_poly( ( 3.0, 1.0 ), ( 6.5, 9.0 ) ),
+	] )
+	# Cardinal drafting arrows ← ↑ → ↓ (U+2190..U+2193, ГОСТ 2.307-2011)
+	# Expressive filled triangular arrowhead (~25 deg, L/W ~ 2.25) + 0.85d shaft:
+	# - Horizontal ←/→: full length 15d (2100 = 1.5h), head L=7.0d (980), W=3.1d (434), shaft visible 8.0d (1120)
+	# - Vertical ↑/↓: full height 1500 (y=-50..1450), head L=800 (5.714d), W=364 (2.6d), shaft visible 700 (5.0d)
+	# Closed triangle contour is kept filled & sharp by expand-stroke-sfd.py.
+	def _gostArrowHead ( tip_x, tip_y, dx, dy, length, half_w ) :
+		norm = math.hypot( dx, dy )
+		ux, uy = dx / norm, dy / norm
+		px, py = -uy, ux
+		bx, by = tip_x - ux * length, tip_y - uy * length
+		cmds = _start( tip_x, tip_y )
+		_line( cmds, bx + px * half_w, by + py * half_w )
+		_line( cmds, bx - px * half_w, by - py * half_w )
+		cmds.append( ( 'close', None ) )
+		return cmds
+
+	y_bot = -50.0 / D
+	y_top = 1450.0 / D
+	v_head_len = 800.0 / D
+	v_head_hw = 182.0 / D
+	shaft_r = 0.425  # half of 0.85d shaft
+
+	g[ '\u2190' ] = ( 15, [
+		_poly( ( 15.0 - shaft_r, 5.0 ), ( 5.5, 5.0 ) ),
+		_gostArrowHead( 0.0, 5.0, -1.0, 0.0, 7.0, 1.55 ),
+	] )
+	g[ '\u2191' ] = ( 4.5, [
+		_poly( ( 2.25, y_bot + shaft_r ), ( 2.25, y_top - v_head_len + 1.2 ) ),
+		_gostArrowHead( 2.25, y_top, 0.0, 1.0, v_head_len, v_head_hw ),
+	] )
+	g[ '\u2192' ] = ( 15, [
+		_poly( ( shaft_r, 5.0 ), ( 9.5, 5.0 ) ),
+		_gostArrowHead( 15.0, 5.0, 1.0, 0.0, 7.0, 1.55 ),
+	] )
+	g[ '\u2193' ] = ( 4.5, [
+		_poly( ( 2.25, y_top - shaft_r ), ( 2.25, y_bot + v_head_len - 1.2 ) ),
+		_gostArrowHead( 2.25, y_bot, 0.0, -1.0, v_head_len, v_head_hw ),
 	] )
 	# Circular runout ↗ (U+2197, ГОСТ 2.308-2011 — биение)
 	g[ '\u2197' ] = ( 6, [
@@ -1356,12 +1399,16 @@ def buildTypeBGlyphs ( font ) :
 	grk_low = greekLowerGlyphs( cyr_low )
 	syms = symbolGlyphs( lat_up )
 
-	# Ensure all GOST 2.304-81 & GOST 2.308-2011 symbol codepoints exist in the font
+	# Ensure the engineering symbol codepoints exist in the font
 	ensure_cps = (
 		0x25A1,  # □ square
 		0x2312,  # ⌒ profile of a line
 		0x2313,  # ⌓ profile of a surface
 		0x2AFD,  # ⫽ parallelism (60-deg)
+		0x2190,  # ← left arrow
+		0x2191,  # ↑ up arrow
+		0x2192,  # → right arrow
+		0x2193,  # ↓ down arrow
 		0x2197,  # ↗ circular runout
 		0x2330,  # ⌰ total runout
 		0x24C2,  # Ⓜ MMC
@@ -1369,6 +1416,7 @@ def buildTypeBGlyphs ( font ) :
 		0x24C5,  # Ⓟ projected tolerance zone
 		0x24BB,  # Ⓕ free state
 		0x24BA,  # Ⓔ envelope requirement
+		0x2333,  # ⌳ slope
 		0x2334,  # ⌴ counterbore
 		0x2335,  # ⌵ countersink
 		0x21A7,  # ↧ depth
@@ -1397,6 +1445,8 @@ def buildTypeBGlyphs ( font ) :
 		0xE023,  # Шероховатость: базовый с полкой
 		0xE024,  # Шероховатость: с удалением слоя и полкой
 		0xE025,  # Шероховатость: без удаления слоя и полкой
+		0xE030,  # Уклон остриём влево
+		0xE031,  # Конусность остриём влево
 	)
 	for cp in ensure_cps :
 		if cp not in by_unicode :

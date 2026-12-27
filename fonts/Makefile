@@ -129,7 +129,7 @@ define generateTargetFromSources
 
 FFGENERATE$(1)  ?= $(FONTSTOOLSDIR)/generate-$(1).py
 $(1)DEPS        ?= $$(FFGENERATE$(1)) $(FONTSTOOLSLIBS)
-export $(1)TARGETS ?= $2
+$(1)TARGETS ?= $2
 $(call pushArtifactTargets,$(1)TARGETS)
 $(1)SOURCES     ?= $3
 
